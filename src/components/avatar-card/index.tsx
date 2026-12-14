@@ -37,9 +37,9 @@ const AvatarCard: React.FC<AvatarCardProps> = ({
             </div>
           </div>
         ) : (
-          <div className="avatar opacity-90">
+          <div className="avatar opacity-100">
             <div
-              className={`mb-8 rounded-full w-32 h-32 ${
+              className={`mb-8 rounded-full w-48 h-48 ${
                 avatarRing
                   ? 'ring-3 ring-primary ring-offset-base-100 ring-offset-2'
                   : ''
