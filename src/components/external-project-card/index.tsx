@@ -20,10 +20,10 @@ const ExternalProjectCard = ({
     for (let index = 0; index < externalProjects.length; index++) {
       array.push(
         <div className="card shadow-md card-sm bg-base-100" key={index}>
-          <div className="p-8 h-full w-full">
+          <div className="p-4 h-full w-full">
             <div className="flex items-center flex-col">
               <div className="w-full">
-                <div className="flex items-start px-4">
+                <div className="flex items-start px-0">
                   <div className="w-full">
                     <h2>
                       {skeleton({
@@ -32,8 +32,8 @@ const ExternalProjectCard = ({
                         className: 'mb-2 mx-auto',
                       })}
                     </h2>
-                    <div className="avatar w-full h-full">
-                      <div className="w-24 h-24 mask mask-squircle mx-auto">
+                   <div className="w-full">
+                    <div className="w-full aspect-video rounded-md overflow-hidden">
                         {skeleton({
                           widthCls: 'w-full',
                           heightCls: 'h-full',
