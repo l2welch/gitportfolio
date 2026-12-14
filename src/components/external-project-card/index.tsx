@@ -1,3 +1,4 @@
+
 import { Fragment } from 'react';
 import LazyImage from '../lazy-image';
 import { MdOpenInNew } from 'react-icons/md';
@@ -23,7 +24,7 @@ const ExternalProjectCard = ({
           <div className="p-4 h-full w-full">
             <div className="flex items-center flex-col">
               <div className="w-full">
-                <div className="flex items-start px-0">
+                <div className="flex items-start">
                   <div className="w-full">
                     <h2>
                       {skeleton({
@@ -32,14 +33,12 @@ const ExternalProjectCard = ({
                         className: 'mb-2 mx-auto',
                       })}
                     </h2>
-                   <div className="w-full">
                     <div className="w-full aspect-video rounded-md overflow-hidden">
-                        {skeleton({
-                          widthCls: 'w-full',
-                          heightCls: 'h-full',
-                          shape: '',
-                        })}
-                      </div>
+                      {skeleton({
+                        widthCls: 'w-full',
+                        heightCls: 'h-full',
+                        shape: '',
+                      })}
                     </div>
                     <div className="mt-2">
                       {skeleton({
@@ -89,20 +88,20 @@ const ExternalProjectCard = ({
           window?.open(item.link, '_blank');
         }}
       >
-        <div className="p-8 h-full w-full">
+        <div className="p-4 h-full w-full">
           <div className="flex items-center flex-col">
             <div className="w-full">
-              <div className="px-4">
+              <div className="px-0">
                 <div className="text-center w-full">
                   <h2 className="font-medium text-center opacity-60 mb-2">
                     {item.title}
                   </h2>
                   {item.imageUrl && (
-                    <div className="avatar opacity-90">
-                      <div className="w-24 h-24 mask mask-squircle">
+                    <div className="w-full">
+                      <div className="w-full aspect-video rounded-md overflow-hidden [&_img]:w-full [&_img]:h-full [&_img]:object-cover">
                         <LazyImage
                           src={item.imageUrl}
-                          alt={'thumbnail'}
+                          alt={item.title}
                           placeholder={skeleton({
                             widthCls: 'w-full',
                             heightCls: 'h-full',
