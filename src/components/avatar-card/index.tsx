@@ -48,7 +48,7 @@ const AvatarCard: React.FC<AvatarCardProps> = ({
             >
               {
                 <LazyImage
-                  src={profile.avatar ? profile.avatar : FALLBACK_IMAGE}
+                  src={`${import.meta.env.BASE_URL}bajaheadshot.png`}
                   alt={profile.name}
                   placeholder={skeleton({
                     widthCls: 'w-full',
