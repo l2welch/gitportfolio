@@ -115,7 +115,7 @@ const CONFIG = {
       ],
     },
   },
-  seo: { title: 'Livia Welch Awesome Portfolio', description: 'Check out the things I have made!'', imageURL: '' },
+  seo: { title: 'Livia Welch Awesome Portfolio', description: 'Check out the things I have made!', imageURL: '' },
   social: {
     linkedin: 'https://www.linkedin.com/in/livia-welch-15b528275/',
     email: 'livia.welch3@gmail.com',
