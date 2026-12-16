@@ -51,15 +51,6 @@ const CONFIG = {
           skills: ['DFMA', 'FEA (SOLIDWORKS Simulation)', 'Mass Optimization'],
         },
         {
-          title: 'Autonomous Block Sorting Robot',
-          description:
-            'Autonomous VEX IQ robot that identifies LEGO blocks by colour or dimensions and sorts them into three designated compartments.',
-          imageUrl:
-            '/gitportfolio/VEXRobot.jpg',
-          link: '/gitportfolio/public/VEXRobot.jpg',
-          skills: ['Mechanical Design', 'VEXcode', 'Systems Integration', 'Team Leading'],
-        },
-        {
           title: 'AGV Pneumatic Transfer Clamp',
           description:
             'Stopper-clamp designed to secure Automated Guided Vehicle (AGV) carrying rear suspension member to perform manual suspension assembly.',
@@ -67,6 +58,15 @@ const CONFIG = {
             '/gitportfolio/AGVTransferClamp.png',
           link: '/gitportfolio/public/AGVTransferClamp.png',
           skills: ['DFMA', '3D Printing', 'Line-side Integration'],
+        },
+        {
+          title: 'Autonomous Block Sorting Robot',
+          description:
+            'Autonomous VEX IQ robot that identifies LEGO blocks by colour or dimensions and sorts them into three designated compartments.',
+          imageUrl:
+            '/gitportfolio/VEXRobot.jpg',
+          link: '/gitportfolio/public/VEXRobot.jpg',
+          skills: ['Mechanical Design', 'VEXcode', 'Systems Integration', 'Team Leading'],
         },
         {
           title: 'Project Name',
