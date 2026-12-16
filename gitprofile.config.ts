@@ -49,12 +49,12 @@ const CONFIG = {
           link: '/gitportfolio/projects/BajaSteeringWheel.jpg',
         },
         {
-          title: 'Project Name',
+          title: 'Autonomous Block Sorting Robot',
           description:
-            'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
+            'Completely autonomous VEX IQ robot that identifies LEGO blocks by colour or dimensions and sorts them into designated compartments.',
           imageUrl:
-            'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://example.com',
+            '/gitportfolio/VEXRobot.jpg',
+          link: '/gitportfolio/public/VEXRobot.jpg',
         },
         {
           title: 'Project Name',
