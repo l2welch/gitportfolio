@@ -43,7 +43,7 @@ const CONFIG = {
         {
           title: 'Baja SAE Steering Wheel',
           description:
-            'Steering wheel designed and fabricated for off-roading buggy within the UWaterloo Baja SAE design team.',
+            'Steering wheel designed and fabricated for custom-built off-roading buggy within the UWaterloo Baja SAE design team.',
           imageUrl:
             '/gitportfolio/projects/BajaSteeringWheel.jpg',
           link: '/gitportfolio/projects/BajaSteeringWheel.jpg',
