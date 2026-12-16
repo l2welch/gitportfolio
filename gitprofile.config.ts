@@ -39,6 +39,7 @@ const CONFIG = {
           imageUrl:
              '/gitportfolio/Fuel Line Checker R1.jpg',
           link: '/gitportfolio/projects/FuelChecker.html',
+          skills: ['Arduino IDE Coding', 'Circuit Design', 'Iterative Rapid Prototyping'],
         },
         {
           title: 'Baja SAE Steering Wheel',
@@ -56,6 +57,7 @@ const CONFIG = {
           imageUrl:
             '/gitportfolio/VEXRobot.jpg',
           link: '/gitportfolio/public/VEXRobot.jpg',
+          skills: ['Mechanical Design', 'VEX IDE Coding', 'Systems Integration', 'Project Management'],
         },
         {
           title: 'AGV Pneumatic Transfer Clamp',
@@ -64,6 +66,7 @@ const CONFIG = {
           imageUrl:
             '/gitportfolio/AGVTransferClamp.png',
           link: '/gitportfolio/public/AGVTransferClamp.png',
+          skills: ['DFMA', 'Rapid Prototyping', 'Line-side Integration'],
         },
         {
           title: 'Project Name',
