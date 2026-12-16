@@ -122,7 +122,7 @@ const ExternalProjectCard = ({
               {item.skills.map((skill, skillIndex) => (
                 <span
                   key={skillIndex}
-                  className="bg-primary text-primary-content text-xs font-medium px-2 py-1 rounded-md"
+                  className="bg-primary text-primary-content text-[11px] font-medium px-2 py-0.5 rounded-sm"
                 >
                   {skill}
                 </span>
