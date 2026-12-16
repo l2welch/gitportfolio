@@ -115,14 +115,14 @@ const CONFIG = {
       ],
     },
   },
-  seo: { title: 'Portfolio of Ariful Alam', description: '', imageURL: '' },
+  seo: { title: 'Livia Welch Awesome Portfolio', description: 'Check out the things I have made!'', imageURL: '' },
   social: {
     linkedin: 'https://www.linkedin.com/in/livia-welch-15b528275/',
     email: 'livia.welch3@gmail.com',
   },
   resume: {
     fileUrl:
-      'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf', // Empty fileUrl will hide the `Download Resume` button.
+      '/gitportfolio/public/EngineeringResume1.pdf', // Empty fileUrl will hide the `Download Resume` button.
   },
   skills: [
     'DFMA',
