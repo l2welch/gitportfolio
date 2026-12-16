@@ -61,8 +61,8 @@ const CONFIG = {
           description:
             'Stopper-clamp designed to secure Automated Guided Vehicle (AGV) carrying rear suspension member to perform manual suspension assembly.',
           imageUrl:
-            '/gitportfolio/AGVTransferClamp.jpg',
-          link: '/gitportfolio/public/AGVTransferClamp.jpg',
+            '/gitportfolio/AGVTransferClamp.png',
+          link: '/gitportfolio/public/AGVTransferClamp.png',
         },
         {
           title: 'Project Name',
