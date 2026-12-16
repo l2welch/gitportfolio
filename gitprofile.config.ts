@@ -47,6 +47,7 @@ const CONFIG = {
           imageUrl:
             '/gitportfolio/BajaSteeringWheel.jpg',
           link: '/gitportfolio/projects/BajaSteeringWheel.jpg',
+          skills: ['DFMA', '3D Printing', 'FEA', 'SOLIDWORKS'],
         },
         {
           title: 'Autonomous Block Sorting Robot',
