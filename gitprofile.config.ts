@@ -51,18 +51,18 @@ const CONFIG = {
         {
           title: 'Autonomous Block Sorting Robot',
           description:
-            'Completely autonomous VEX IQ robot that identifies LEGO blocks by colour or dimensions and sorts them into designated compartments.',
+            'Autonomous VEX IQ robot that identifies LEGO blocks by colour or dimensions and sorts them into three designated compartments.',
           imageUrl:
             '/gitportfolio/VEXRobot.jpg',
           link: '/gitportfolio/public/VEXRobot.jpg',
         },
         {
-          title: 'Project Name',
+          title: 'AGV Pneumatic Transfer Clamp',
           description:
-            'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
+            'Stopper-clamp designed to secure Automated Guided Vehicle (AGV) carrying rear suspension member to perform manual suspension assembly.',
           imageUrl:
-            'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://example.com',
+            '/gitportfolio/AGVTransferClamp.jpg',
+          link: '/gitportfolio/public/AGVTransferClamp.jpg',
         },
         {
           title: 'Project Name',
