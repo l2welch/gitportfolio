@@ -57,7 +57,7 @@ const CONFIG = {
           imageUrl:
             '/gitportfolio/VEXRobot.jpg',
           link: '/gitportfolio/public/VEXRobot.jpg',
-          skills: ['Mechanical Design', 'VEX IDE Coding', 'Systems Integration', 'Project Management'],
+          skills: ['Mechanical Design', 'VEXcode', 'Systems Integration', 'Team Leading'],
         },
         {
           title: 'AGV Pneumatic Transfer Clamp',
