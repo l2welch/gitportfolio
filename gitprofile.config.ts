@@ -41,12 +41,12 @@ const CONFIG = {
           link: '/gitportfolio/projects/FuelChecker.html',
         },
         {
-          title: 'Project Name',
+          title: 'Baja SAE Steering Wheel',
           description:
-            'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
+            'Steering wheel designed and fabricated for off-roading buggy within the UWaterloo Baja SAE design team.',
           imageUrl:
-            'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://example.com',
+            '/gitportfolio/projects/BajaSteeringWheel.jpg',
+          link: '/gitportfolio/projects/BajaSteeringWheel.jpg',
         },
         {
           title: 'Project Name',
