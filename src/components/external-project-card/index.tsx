@@ -93,9 +93,22 @@ const ExternalProjectCard = ({
             <div className="w-full">
               <div className="px-0">
                 <div className="text-center w-full">
-                  <h2 className="text-xl font-bold text-center text-base-content mb-3">
+                 <h2 className="text-xl font-bold text-center text-base-content mb-2">
                     {item.title}
                   </h2>
+
+                {item.skills && item.skills.length > 0 && (
+                  <div className="flex flex-wrap justify-center gap-1.5 mb-3">
+                    {item.skills.map((skill, skillIndex) => (
+                              <span
+                                  key={skillIndex}
+                    className="bg-primary text-primary-content text-xs font-medium px-2 py-1 rounded-md"
+                      >
+                    {skill}
+                    </span>
+                   ))}
+                    </div>
+                  )}
                   {item.imageUrl && (
                     <div className="w-full">
                       <div className="w-full aspect-video rounded-md overflow-hidden [&_img]:w-full [&_img]:h-full [&_img]:object-cover">
@@ -112,8 +125,21 @@ const ExternalProjectCard = ({
                     </div>
                   )}
                   <p className="mt-2 text-base-content text-sm text-justify">
-                    {item.description}
-                  </p>
+  {item.description}
+</p>
+
+{item.skills && item.skills.length > 0 && (
+  <div className="flex flex-wrap justify-start gap-1.5 mt-4">
+    {item.skills.map((skill, skillIndex) => (
+      <span
+        key={skillIndex}
+        className="bg-primary text-primary-content text-xs font-medium px-2 py-1 rounded-md"
+      >
+        {skill}
+      </span>
+    ))}
+  </div>
+)}
                 </div>
               </div>
             </div>
