@@ -122,7 +122,7 @@ const CONFIG = {
   },
   resume: {
     fileUrl:
-      '/gitportfolio/public/EngineeringResume1.pdf', // Empty fileUrl will hide the `Download Resume` button.
+      '/gitportfolio/public/EngineeringResume1.0.pdf', // Empty fileUrl will hide the `Download Resume` button.
   },
   skills: [
     'DFMA',
