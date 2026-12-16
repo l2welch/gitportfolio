@@ -48,7 +48,7 @@ const CONFIG = {
           imageUrl:
             '/gitportfolio/BajaSteeringWheel.jpg',
           link: '/gitportfolio/projects/BajaSteeringWheel.jpg',
-          skills: ['DFMA', '3D Printing', 'FEA (SOLIDWORKS Simulation)', 'Mass Optimization'],
+          skills: ['DFMA', 'FEA (SOLIDWORKS Simulation)', 'Mass Optimization'],
         },
         {
           title: 'Autonomous Block Sorting Robot',
@@ -66,7 +66,7 @@ const CONFIG = {
           imageUrl:
             '/gitportfolio/AGVTransferClamp.png',
           link: '/gitportfolio/public/AGVTransferClamp.png',
-          skills: ['DFMA', 'Rapid Prototyping', 'Line-side Integration'],
+          skills: ['DFMA', '3D Printing', 'Line-side Integration'],
         },
         {
           title: 'Project Name',
