@@ -190,14 +190,6 @@ const CONFIG = {
       companyLink: 'https://www.impactskateclub.com/',
     },
   ],
-  certifications: [
-    {
-      name: 'Lorem ipsum',
-      body: 'Lorem ipsum dolor sit amet',
-      year: 'March 2022',
-      link: 'https://example.com',
-    },
-  ],
   educations: [
     {
       institution: 'University of Waterloo',
