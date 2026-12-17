@@ -48,7 +48,7 @@ const CONFIG = {
           imageUrl:
             '/gitportfolio/BajaSteeringWheel.jpg',
           link: '/gitportfolio/projects/BajaSteeringWheel.jpg',
-          skills: ['DFMA', 'FEA (SOLIDWORKS Simulation)', 'Mass Optimization'],
+          skills: ['Surface Modelling', 'FEA (SOLIDWORKS Simulation)', 'Mass Optimization'],
         },
         {
           title: 'AGV Pneumatic Transfer Clamp',
@@ -116,12 +116,19 @@ const CONFIG = {
             'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
           link: 'https://example.com',
         },
+        {
+          title: 'Handmade Chess Set',
+          description: 'Stoneware handmade chess set made using slab and wheel thrown techniques.',
+          imageUrl: '/gitportfolio/ChessSet.jpg',
+          link: '/gitportfolio/ChessSet.jpg',
+          category: 'art',
+        },
       ],
     },
   },
   seo: { title: 'Livia Welch Awesome Portfolio', description: 'Check out the things I have made!', imageURL: '' },
   social: {
-    linkedin: 'https://www.linkedin.com/in/livia-welch-15b528275/',
+    linkedin: 'https://www.linkedin.com/in/livia-welch/',
     email: 'livia.welch3@gmail.com',
   },
   resume: {
@@ -186,16 +193,16 @@ const CONFIG = {
   ],
   educations: [
     {
-      institution: 'Institution Name',
-      degree: 'Degree',
-      from: '2015',
-      to: '2019',
+      institution: 'University of Waterloo',
+      degree: 'BACs. Mechanical Engineering',
+      from: '2025',
+      to: 'Present',
     },
     {
-      institution: 'Institution Name',
-      degree: 'Degree',
-      from: '2012',
-      to: '2014',
+      institution: 'Northern Secondary School',
+      degree: 'High School Degree',
+      from: '2020',
+      to: '2024',
     },
   ],
 
