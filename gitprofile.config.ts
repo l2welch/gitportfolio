@@ -83,7 +83,7 @@ const CONFIG = {
         {
           title: 'meep',
           description:
-            'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
+            'meep meep',
           imageUrl:
             'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
           link: 'https://example.com',
@@ -96,10 +96,31 @@ const CONFIG = {
           category: 'art',
         },
         {
-          title: 'Handmade Chess Set',
-          description: 'Stoneware handmade chess set made using slab and wheel thrown techniques.',
-          imageUrl: '/gitportfolio/ChessSet.jpg',
-          link: '/gitportfolio/ChessSet.jpg',
+          title: 'LivinStudios - Small Business',
+          description: 'Self-operated small pottery business.',
+          imageUrl: '/gitportfolio/LivinStudios.jpg',
+          link: '/gitportfolio/LivinStudios.jpg',
+          category: 'art',
+        },
+        {
+          title: 'Plant Etagere',
+          description: 'Wooden plant stand made from recycled pressboard and veneer.',
+          imageUrl: '/gitportfolio/PlantEtagere.jpg',
+          link: '/gitportfolio/PlantEtagere.jpg',
+          category: 'art',
+        },
+        {
+          title: 'Japanese-Inspired Tea Set',
+          description: 'Ceramic tea set thrown on the wheel.',
+          imageUrl: '/gitportfolio/Teapot.jpg',
+          link: '/gitportfolio/Teapot.jpg',
+          category: 'art',
+        },
+        {
+          title: 'SkateRacks',
+          description: '3D Printed skateboard holder.',
+          imageUrl: '/gitportfolio/SkateRack.jpg',
+          link: '/gitportfolio/SkateRack.jpg',
           category: 'art',
         },
       ],
