@@ -82,6 +82,7 @@ interface ExternalProjects {
     link: string;
     skills?: string[];
     category?: 'project' | 'art';
+    excludeSkills?: string[];
   }[];
 }
 
