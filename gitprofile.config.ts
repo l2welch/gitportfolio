@@ -105,7 +105,7 @@ const CONFIG = {
         {
           title: 'Plant Etagere',
           description: 'Wooden plant stand made from recycled pressboard and veneer.',
-          imageUrl: '/gitportfolio/PlantEtagere.jpg',
+          imageUrl: '/gitportfolio/PlantEtagere.png',
           link: '/gitportfolio/PlantEtagere.png',
           category: 'art',
         },
@@ -117,9 +117,9 @@ const CONFIG = {
           category: 'art',
         },
         {
-          title: 'SkateRacks',
+          title: 'SkateRacks - Small Business',
           description: '3D Printed skateboard holder.',
-          imageUrl: '/gitportfolio/SkateRack.jpg',
+          imageUrl: '/gitportfolio/SkateRack.png',
           link: '/gitportfolio/SkateRack.png',
           category: 'art',
         },
