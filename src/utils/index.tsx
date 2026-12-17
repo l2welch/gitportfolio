@@ -90,9 +90,13 @@ export const getSanitizedConfig = (
         ...new Set([
         ...(config?.skills || []),
         ...(config?.projects?.external?.projects || [])
-      .flatMap((project) => project.skills || []),
+          .flatMap((project) =>
+            (project.skills || []).filter(
+              (skill) => !(project.excludeSkills || []).includes(skill),
+            ),
+          ),
       ]),
-      ],
+    ],
       experiences:
         config?.experiences?.filter(
           (experience) =>
