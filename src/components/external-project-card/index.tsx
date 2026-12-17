@@ -18,11 +18,11 @@ const ExternalProjectCard = ({
 }) => {
 
   const designProjects = externalProjects.filter(
-    (item) => item.category !== 'work',
+    (item) => item.category !== 'art',
   );
 
-  const workHighlights = externalProjects.filter(
-    (item) => item.category === 'work',
+  const artHighlights = externalProjects.filter(
+    (item) => item.category === 'art',
   );
 
   const renderSkeleton = (projects: SanitizedExternalProject[]) => {
@@ -142,7 +142,7 @@ const ExternalProjectCard = ({
   const renderSection = (
     sectionHeader: string,
     projects: SanitizedExternalProject[],
-    isWork: boolean,
+    isArt: boolean,
   ) => {
     if (projects.length === 0) return null;
 
@@ -163,8 +163,8 @@ const ExternalProjectCard = ({
                   })
                 ) : (
                   <div className="flex items-center justify-center w-12 h-12 bg-primary/10 rounded-xl">
-                    {isWork ? (
-                      <MdWorkOutline className="text-2xl" />
+                    {isArt ? (
+                      <MdArtOutline className="text-2xl" />
                     ) : (
                       <MdOpenInNew className="text-2xl" />
                     )}
@@ -182,7 +182,7 @@ const ExternalProjectCard = ({
                     {loading
                       ? skeleton({ widthCls: 'w-32', heightCls: 'h-4' })
                       : `Showcasing ${projects.length} ${
-                          isWork ? 'work highlights' : 'projects'
+                          isArt ? 'art highlights' : 'projects'
                         }`}
                   </div>
                 </div>
@@ -205,7 +205,7 @@ const ExternalProjectCard = ({
   return (
     <Fragment>
       {renderSection(header, designProjects, false)}
-      {renderSection('Work Highlights', workHighlights, true)}
+      {renderSection('Art Highlights', artHighlights, true)}
     </Fragment>
   );
 };
