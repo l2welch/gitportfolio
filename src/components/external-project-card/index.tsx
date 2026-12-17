@@ -164,9 +164,9 @@ const ExternalProjectCard = ({
                 ) : (
                   <div className="flex items-center justify-center w-12 h-12 bg-primary/10 rounded-xl">
                     {isArt ? (
-                      <MdArtOutline className="text-2xl" />
+                      <MdStarOutline className="text-2xl" />
                     ) : (
-                      <MdOpenInNew className="text-2xl" />
+                      <MdEngineering className="text-2xl" />
                     )}
                   </div>
                 )}
@@ -205,7 +205,7 @@ const ExternalProjectCard = ({
   return (
     <Fragment>
       {renderSection(header, designProjects, false)}
-      {renderSection('Art Highlights', artHighlights, true)}
+      {renderSection('Art Projects', artHighlights, true)}
     </Fragment>
   );
 };
