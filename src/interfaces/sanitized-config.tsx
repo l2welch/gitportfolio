@@ -25,6 +25,7 @@ export interface SanitizedExternalProject {
   imageUrl?: string;
   link: string;
   skills?: string[];
+  category?: 'project' | 'art';
 }
 
 export interface SanitizedExternalProjects {
