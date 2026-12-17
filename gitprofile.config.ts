@@ -73,7 +73,7 @@ const CONFIG = {
         {
           title: 'Formula Snail',
           description:
-            'Build-your-own roller-coaster toy powered by a torsional spring.',
+            'Build-your-own roller-coaster toy powered by a torsional spring and inspired by childhood fascination of the speedy propulsion mechanism inside tape measures.',
           imageUrl:
             '/gitportfolio/FormulaSnail.jpg',
           link: '/gitportfolio/public/FormulaSnail.jpg',
@@ -97,7 +97,7 @@ const CONFIG = {
           link: 'https://example.com',
         },
         {
-          title: 'Handmade Chess Set',
+          title: 'Ceramic Chess Set',
           description: 'Stoneware handmade chess set made using slab and wheel thrown techniques.',
           imageUrl: '/gitportfolio/ChessSet.JPG',
           link: '/gitportfolio/ChessSet.JPG',
