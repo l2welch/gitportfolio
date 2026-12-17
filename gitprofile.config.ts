@@ -39,7 +39,7 @@ const CONFIG = {
           imageUrl:
              '/gitportfolio/Fuel Line Checker R1.jpg',
           link: '/gitportfolio/projects/FuelChecker.html',
-          skills: ['Arduino IDE Coding', 'Circuit Design'],
+          skills: ['Arduino IDE Coding', 'Circuit Design', 'Iterative Rapid Prototyping'],
           excludeSkills: ['Iterative Rapid Prototyping'],
         },
         {
@@ -58,7 +58,7 @@ const CONFIG = {
           imageUrl:
             '/gitportfolio/AGVTransferClamp.png',
           link: '/gitportfolio/public/AGVTransferClamp.png',
-          skills: ['DFMA', '3D Printing'],
+          skills: ['DFMA', '3D Printing', 'Equipment Integration'],
           excludeSkills: ['Equipment Integration'],
         },
         {
@@ -77,7 +77,7 @@ const CONFIG = {
           imageUrl:
             '/gitportfolio/FormulaSnail.jpg',
           link: '/gitportfolio/public/FormulaSnail.jpg',
-          skills: ['Leadership'],
+          skills: ['Leadership', 'Iterative Design'],
           excludeSkills: ['Iterative Design'],
         },
         {
