@@ -71,7 +71,7 @@ const CONFIG = {
           skills: ['Mechanical Design', 'VEXcode', 'Systems Integration', 'Leadership'],
         },
         {
-          title: 'Formula Snail',
+          title: '"Formula Snail" Toy Design',
           description:
             'Build-your-own roller-coaster toy powered by a torsional spring and inspired by childhood fascination of the speedy propulsion mechanism inside tape measures.',
           imageUrl:
@@ -81,15 +81,7 @@ const CONFIG = {
           excludeSkills: ['Iterative Design'],
         },
         {
-          title: 'Project Name',
-          description:
-            'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
-          imageUrl:
-            'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://example.com',
-        },
-        {
-          title: 'Project Name',
+          title: 'meep',
           description:
             'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
           imageUrl:
