@@ -39,7 +39,8 @@ const CONFIG = {
           imageUrl:
              '/gitportfolio/Fuel Line Checker R1.jpg',
           link: '/gitportfolio/projects/FuelChecker.html',
-          skills: ['Arduino IDE Coding', 'Circuit Design', 'Iterative Rapid Prototyping'],
+          skills: ['Arduino IDE Coding', 'Circuit Design'],
+          excludeSkills: ['Iterative Rapid Prototyping'],
         },
         {
           title: 'Baja SAE Steering Wheel',
@@ -57,7 +58,8 @@ const CONFIG = {
           imageUrl:
             '/gitportfolio/AGVTransferClamp.png',
           link: '/gitportfolio/public/AGVTransferClamp.png',
-          skills: ['DFMA', '3D Printing', 'Line-side Integration'],
+          skills: ['DFMA', '3D Printing'],
+          excludeSkills: ['Equipment Integration'],
         },
         {
           title: 'Autonomous Block Sorting Robot',
@@ -66,7 +68,7 @@ const CONFIG = {
           imageUrl:
             '/gitportfolio/VEXRobot.jpg',
           link: '/gitportfolio/public/VEXRobot.jpg',
-          skills: ['Mechanical Design', 'VEXcode', 'Systems Integration', 'Team Leading'],
+          skills: ['Mechanical Design', 'VEXcode', 'Systems Integration', 'Leadership'],
         },
         {
           title: 'Formula Snail',
@@ -75,7 +77,8 @@ const CONFIG = {
           imageUrl:
             '/gitportfolio/FormulaSnail.jpg',
           link: '/gitportfolio/public/FormulaSnail.jpg',
-          skills: ['Iterative Design', 'Team Leading'],
+          skills: ['Leadership'],
+          excludeSkills: ['Iterative Design'],
         },
         {
           title: 'Project Name',
