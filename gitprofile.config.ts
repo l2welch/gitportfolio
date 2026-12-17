@@ -35,7 +35,7 @@ const CONFIG = {
         {
           title: 'Fuel Line Connection Checker',
           description:
-            'Temporary and long-term countermeasures to eliminate safety and productivity risks due to disconnected vapour line on Lexus RX assembly line.',
+            'Temporary and long-term countermeasures to eliminate safety and productivity risks from disconnected vapour lines in vehicle assembly.',
           imageUrl:
              '/gitportfolio/Fuel Line Checker R1.jpg',
           link: '/gitportfolio/projects/FuelChecker.html',
