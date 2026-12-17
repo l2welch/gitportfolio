@@ -69,12 +69,13 @@ const CONFIG = {
           skills: ['Mechanical Design', 'VEXcode', 'Systems Integration', 'Team Leading'],
         },
         {
-          title: 'Project Name',
+          title: 'Formula Snail',
           description:
-            'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
+            'Build-your-own roller-coaster toy powered by a torsional spring.',
           imageUrl:
-            'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://example.com',
+            '/gitportfolio/FormulaSnail.jpg',
+          link: '/gitportfolio/public/FormulaSnail.jpg',
+          skills: ['Iterative Design', 'Team Leading'],
         },
         {
           title: 'Project Name',
