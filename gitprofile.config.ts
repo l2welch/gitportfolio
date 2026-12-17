@@ -95,8 +95,8 @@ const CONFIG = {
         {
           title: 'Handmade Chess Set',
           description: 'Stoneware handmade chess set made using slab and wheel thrown techniques.',
-          imageUrl: '/gitportfolio/ChessSet.jpg',
-          link: '/gitportfolio/ChessSet.jpg',
+          imageUrl: '/gitportfolio/ChessSet.JPG',
+          link: '/gitportfolio/ChessSet.JPG',
           category: 'art',
         },
         {
