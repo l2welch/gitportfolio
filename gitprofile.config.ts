@@ -71,24 +71,6 @@ const CONFIG = {
           skills: ['Mechanical Design', 'VEXcode', 'Systems Integration', 'Leadership'],
         },
         {
-          title: '"Formula Snail" Toy Design',
-          description:
-            'Build-your-own roller-coaster toy powered by a torsional spring and inspired by childhood fascination of the speedy propulsion mechanism inside tape measures.',
-          imageUrl:
-            '/gitportfolio/FormulaSnail.jpg',
-          link: '/gitportfolio/public/FormulaSnail.jpg',
-          skills: ['Leadership', 'Iterative Design'],
-          excludeSkills: ['Iterative Design'],
-        },
-        {
-          title: 'meep',
-          description:
-            'meep meep',
-          imageUrl:
-            'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://example.com',
-        },
-        {
           title: 'Ceramic Chess Set',
           description: 'Stoneware handmade chess set made using slab and wheel thrown techniques.',
           imageUrl: '/gitportfolio/ChessSet.JPG',
