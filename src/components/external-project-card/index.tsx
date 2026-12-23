@@ -1,5 +1,6 @@
 
-import { Fragment } from 'react';
+import { Fragment, useState } from 'react';
+import { ArtProjectModal } from '../project-page';
 import LazyImage from '../lazy-image';
 import { MdEngineering, MdStarOutline } from 'react-icons/md';
 import { ga, skeleton } from '../../utils';
@@ -17,6 +18,9 @@ const ExternalProjectCard = ({
   googleAnalyticId?: string;
 }) => {
 
+  const [selectedArt, setSelectedArt] =
+  useState<SanitizedExternalProject | null>(null);
+  
   const designProjects = externalProjects.filter(
     (item) => item.category !== 'art',
   );
