@@ -148,3 +148,31 @@ svg {
     opacity: 1;
   }
 }
+/* Art project modal */
+
+.art-project-dialog[open] {
+  animation: art-project-expand 250ms ease-out;
+}
+
+.art-project-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(3px);
+}
+
+@keyframes art-project-expand {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .art-project-dialog[open] {
+    animation: none;
+  }
+}
