@@ -83,6 +83,8 @@ interface ExternalProjects {
     skills?: string[];
     category?: 'project' | 'art';
     excludeSkills?: string[];
+    slug?: string;
+    details?: import('./src/interfaces/project-details').ProjectDetails;
   }[];
 }
 
