@@ -41,6 +41,35 @@ const CONFIG = {
           link: '/gitportfolio/projects/FuelChecker.html',
           skills: ['Arduino IDE Coding', 'Circuit Design', 'Iterative Rapid Prototyping'],
           excludeSkills: ['Iterative Rapid Prototyping'],
+          slug: 'fuel-line-connection-checker',
+            details: {
+            subtitle: 'Toyota Motor Manufacturing Canada',
+          
+            overview: '',
+          
+            sections: [
+              {
+                title: 'Breaking Down the Problem',
+                text: '',
+              },
+              {
+                title: 'Design Requirements',
+                text: '',
+              },
+              {
+                title: 'Development',
+                text: '',
+              },
+              {
+                title: 'Results & Takeaways',
+                text: '',
+              },
+              {
+                title: 'Further Development',
+                text: '',
+              },
+            ],
+        },
         },
         {
           title: 'Baja SAE Steering Wheel',
@@ -50,6 +79,35 @@ const CONFIG = {
             '/gitportfolio/BajaSteeringWheel.jpg',
           link: '/gitportfolio/projects/BajaSteeringWheel.jpg',
           skills: ['Surface Modelling', 'FEA (SOLIDWORKS Simulation)', 'Mass Optimization'],
+          slug: 'baja-steering-wheel',
+            details: {
+            subtitle: 'University of Waterloo · Baja SAE',
+          
+            overview: '',
+          
+            sections: [
+              {
+                title: 'Design Requirements',
+                text: '',
+              },
+              {
+                title: 'Prototyping',
+                text: '',
+              },
+              {
+                title: 'Validation & Analysis',
+                text: '',
+              },
+              {
+                title: 'Manufacturing',
+                text: '',
+              },
+              {
+                title: 'Results & Takeaways',
+                text: '',
+              },
+            ],
+          },
         },
         {
           title: 'AGV Pneumatic Transfer Clamp',
@@ -60,6 +118,27 @@ const CONFIG = {
           link: '/gitportfolio/public/AGVTransferClamp.png',
           skills: ['DFMA', '3D Printing', 'Equipment Integration'],
           excludeSkills: ['Equipment Integration'],
+          slug: 'agv-pneumatic-transfer-clamp',
+            details: {
+            subtitle: '',
+          
+            overview: '',
+          
+            sections: [
+              {
+                title: 'Design Requirements',
+                text: '',
+              },
+              {
+                title: 'Development',
+                text: '',
+              },
+              {
+                title: 'Results & Takeaways',
+                text: '',
+              },
+            ],
+          },
         },
         {
           title: 'Autonomous Block Sorting Robot',
@@ -69,6 +148,35 @@ const CONFIG = {
             '/gitportfolio/VEXRobot.jpg',
           link: '/gitportfolio/public/VEXRobot.jpg',
           skills: ['Mechanical Design', 'VEXcode', 'Systems Integration', 'Leadership'],
+          slug: 'autonomous-block-sorter',
+            details: {
+            subtitle: 'University of Waterloo · Mechanical Engineering',
+          
+            overview: '',
+          
+            sections: [
+              {
+                title: 'Design Requirements',
+                text: '',
+              },
+              {
+                title: 'Development',
+                text: '',
+              },
+              {
+                title: 'My Contributions',
+                text: '',
+              },
+              {
+                title: 'Results & Takeaways',
+                text: '',
+              },
+              {
+                title: 'The Team',
+                text: '',
+              },
+            ],
+          },
         },
         {
           title: 'Ceramic Chess Set',
@@ -76,6 +184,18 @@ const CONFIG = {
           imageUrl: '/gitportfolio/ChessSet.JPG',
           link: '/gitportfolio/ChessSet.JPG',
           category: 'art',
+          details: {
+          subtitle: '',
+        
+          overview: '',
+        
+          sections: [
+            {
+              title: 'Techniques & Inspiration',
+              text: '',
+            },
+          ],
+        },
         },
         {
           title: 'LivinStudios - Small Business',
@@ -83,6 +203,18 @@ const CONFIG = {
           imageUrl: '/gitportfolio/LivinStudios.jpg',
           link: '/gitportfolio/LivinStudios.jpg',
           category: 'art',
+          details: {
+          subtitle: '',
+        
+          overview: '',
+        
+          sections: [
+            {
+              title: 'Techniques & Inspiration',
+              text: '',
+            },
+          ],
+        },
         },
         {
           title: 'Plant Etagere',
@@ -90,6 +222,18 @@ const CONFIG = {
           imageUrl: '/gitportfolio/PlantEtagere.png',
           link: '/gitportfolio/PlantEtagere.png',
           category: 'art',
+          details: {
+          subtitle: '',
+        
+          overview: '',
+        
+          sections: [
+            {
+              title: 'Techniques & Inspiration',
+              text: '',
+            },
+          ],
+        },
         },
         {
           title: 'Japanese-Inspired Tea Set',
@@ -97,6 +241,18 @@ const CONFIG = {
           imageUrl: '/gitportfolio/Teapot.jpg',
           link: '/gitportfolio/Teapot.jpg',
           category: 'art',
+          details: {
+          subtitle: '',
+        
+          overview: '',
+        
+          sections: [
+            {
+              title: 'Techniques & Inspiration',
+              text: '',
+            },
+          ],
+        },
         },
         {
           title: 'SkateRacks - Small Business',
@@ -104,6 +260,18 @@ const CONFIG = {
           imageUrl: '/gitportfolio/SkateRack.png',
           link: '/gitportfolio/SkateRack.png',
           category: 'art',
+          details: {
+          subtitle: '',
+        
+          overview: '',
+        
+          sections: [
+            {
+              title: 'Techniques & Inspiration',
+              text: '',
+            },
+          ],
+        },
         },
         {
           title: 'FoodBox',
@@ -111,6 +279,18 @@ const CONFIG = {
           imageUrl: '/gitportfolio/FoodBox.png',
           link: '/gitportfolio/FoodBox.png',
           category: 'art',
+          details: {
+          subtitle: '',
+        
+          overview: '',
+        
+          sections: [
+            {
+              title: 'Techniques & Inspiration',
+              text: '',
+            },
+          ],
+        },
         },
       ],
     },
