@@ -25,7 +25,10 @@ export interface SanitizedExternalProject {
   imageUrl?: string;
   link: string;
   skills?: string[];
+  excludeSkills?: string[];
   category?: 'project' | 'art';
+  slug?: string;
+  details?: import('./project-details').ProjectDetails;
 }
 
 export interface SanitizedExternalProjects {
