@@ -80,10 +80,22 @@ const ExternalProjectCard = ({
       <a
         className="card shadow-md card-sm bg-base-100 cursor-pointer"
         key={index}
-        href={item.link}
+        href={
+          item.category === 'art'
+            ? item.link || '#'
+            : item.slug
+              ? `${import.meta.env.BASE_URL}?project=${encodeURIComponent(item.slug)}`
+              : item.link
+        }
+        aria-haspopup={
+          item.category === 'art' ? 'dialog' : undefined
+        }
         onClick={(e) => {
-          e.preventDefault();
-
+          if (item.category === 'art') {
+            e.preventDefault();
+            setSelectedArt(item);
+          }
+      
           try {
             if (googleAnalyticId) {
               ga.event('Click External Project', {
@@ -93,8 +105,6 @@ const ExternalProjectCard = ({
           } catch (error) {
             console.error(error);
           }
-
-          window?.open(item.link, '_blank', 'noopener,noreferrer');
         }}
       >
         <div className="p-4 h-full w-full flex flex-col">
@@ -206,12 +216,19 @@ const ExternalProjectCard = ({
     );
   };
 
-  return (
-    <Fragment>
-      {renderSection(header, designProjects, false)}
-      {renderSection('Art Projects', artHighlights, true)}
-    </Fragment>
-  );
+return (
+  <Fragment>
+    {renderSection(header, designProjects, false)}
+    {renderSection('Art Projects', artHighlights, true)}
+
+    {selectedArt && (
+      <ArtProjectModal
+        project={selectedArt}
+        onClose={() => setSelectedArt(null)}
+      />
+    )}
+  </Fragment>
+);
 };
 
 export default ExternalProjectCard;
