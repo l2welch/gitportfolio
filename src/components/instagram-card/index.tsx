@@ -142,11 +142,11 @@ const InstagramCard = ({
 
             <div className="min-w-0 flex-1">
               <h3 className="text-base sm:text-lg font-bold text-base-content">
-                Activities
+                Instagram Highlights
               </h3>
 
               <div className="text-base-content/60 text-xs sm:text-sm mt-1">
-                Teams & Communities
+                Projects I document on Instagram
               </div>
             </div>
           </div>
