@@ -27,6 +27,7 @@ import ExternalProjectCard from './external-project-card';
 import BlogCard from './blog-card';
 import Footer from './footer';
 import PublicationCard from './publication-card';
+import InstagramCard from './instagram-card';
 
 /**
  * Formats the GitHub rate limit reset time for display.
