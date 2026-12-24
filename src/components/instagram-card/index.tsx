@@ -10,7 +10,7 @@ const instagramAccounts = [
     name: 'Waterloo Baja SAE',
     username: 'waterloobaja',
     description: 'University of Waterloo off-roading buggy student design team.',
-    imageUrl: '/gitportfolio/BajaInstagram.jpg',
+    imageUrl: '/gitportfolio/BajaInstagram.JPG',
   },
   {
     name: 'LivinStudios Pottery',
