@@ -16,7 +16,7 @@ const instagramAccounts = [
     name: 'LivinStudios Pottery',
     username: 'livinstudios',
     description: 'Independently operated small pottery business.',
-    imageUrl: '/gitportfolio/EngineeringInstagram.jpg',
+    imageUrl: '/gitportfolio/LivinstudiosInstagram.jpg',
   },
 ];
 
