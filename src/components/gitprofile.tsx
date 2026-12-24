@@ -291,7 +291,7 @@ const GitProfileContent = ({
                     />
                   )}
                   {sanitizedConfig.blog.display && (
-                    <BlogCard
+                    <InstagramCard
                       loading={loading}
                       googleAnalyticsId={sanitizedConfig.googleAnalytics.id}
                       blog={sanitizedConfig.blog}
