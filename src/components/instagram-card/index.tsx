@@ -8,14 +8,14 @@ import { ga, skeleton } from '../../utils';
 const instagramAccounts = [
   {
     name: 'Waterloo Baja SAE',
-    username: 'ACCOUNT_USERNAME_1',
-    description: 'University of Waterloo student design team.',
+    username: 'waterloobaja',
+    description: 'University of Waterloo off-roading buggy student design team.',
     imageUrl: '/gitportfolio/BajaInstagram.jpg',
   },
   {
-    name: 'Waterloo Engineering',
-    username: 'ACCOUNT_USERNAME_2',
-    description: 'University of Waterloo engineering community.',
+    name: 'LivinStudios Pottery',
+    username: 'livinstudios',
+    description: 'Independently operated small pottery business.',
     imageUrl: '/gitportfolio/EngineeringInstagram.jpg',
   },
 ];
@@ -142,7 +142,7 @@ const InstagramCard = ({
 
             <div className="min-w-0 flex-1">
               <h3 className="text-base sm:text-lg font-bold text-base-content">
-                Instagram Highlights
+                Activities
               </h3>
 
               <div className="text-base-content/60 text-xs sm:text-sm mt-1">
