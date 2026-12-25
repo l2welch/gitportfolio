@@ -58,6 +58,20 @@ const CONFIG = {
               {
                 title: 'Prototyping',
                 text: '',
+                images: [
+                  {
+                    src: '/gitportfolio/SteeringWheelIteration1.jpg',
+                    caption: 'Iteration 1',
+                  },
+                  {
+                    src: '/gitportfolio/SteeringWheelIteration2.jpg',
+                    caption: 'Iteration 2',
+                  },
+                  {
+                    src: '/gitportfolio/SteeringWheelIteration3.jpg',
+                    caption: 'Iteration 3',
+                  },
+                ],
               },
               {
                 title: 'Validation & Analysis',
