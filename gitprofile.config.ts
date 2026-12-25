@@ -49,7 +49,11 @@ const CONFIG = {
             sections: [
               {
                 title: 'Design Requirements',
-                text: '',
+                text: `The design needed to meet the following requirements: 
+                •  Accomodate range of hand sizes & be ergonomic
+                •  Withstand linear and rotational forces from steering use
+                •  Fit in car w/ adequate room for passenger
+                •  Lightweight`,
               },
               {
                 title: 'Prototyping',
