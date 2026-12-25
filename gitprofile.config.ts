@@ -33,45 +33,6 @@ const CONFIG = {
       // To hide the `External Projects` section, keep it empty.
       projects: [
         {
-          title: 'Fuel Line Connection Checker',
-          description:
-            'Temporary and long-term countermeasures to eliminate safety and productivity risks from disconnected vapour lines in vehicle assembly.',
-          imageUrl:
-             '/gitportfolio/Fuel Line Checker R1.jpg',
-          link: '/gitportfolio/projects/FuelChecker.html',
-          skills: ['Arduino IDE Coding', 'Circuit Design', 'Iterative Rapid Prototyping'],
-          excludeSkills: ['Iterative Rapid Prototyping'],
-          slug: 'fuel-line-connection-checker',
-            details: {
-            subtitle: 'Toyota Motor Manufacturing Canada',
-          
-            overview: '',
-          
-            sections: [
-              {
-                title: 'Breaking Down the Problem',
-                text: '',
-              },
-              {
-                title: 'Design Requirements',
-                text: '',
-              },
-              {
-                title: 'Development',
-                text: '',
-              },
-              {
-                title: 'Results & Takeaways',
-                text: '',
-              },
-              {
-                title: 'Further Development',
-                text: '',
-              },
-            ],
-        },
-        },
-        {
           title: 'Baja SAE Steering Wheel',
           description:
             'Steering wheel designed and fabricated for custom-built off-roading buggy within the UWaterloo Baja SAE design team.',
@@ -110,21 +71,25 @@ const CONFIG = {
           },
         },
         {
-          title: 'AGV Pneumatic Transfer Clamp',
+          title: 'Fuel Line Connection Checker',
           description:
-            'Stopper-clamp designed to secure Automated Guided Vehicle (AGV) carrying rear suspension member to perform manual suspension assembly.',
+            'Temporary and long-term countermeasures to eliminate safety and productivity risks from disconnected vapour lines in vehicle assembly.',
           imageUrl:
-            '/gitportfolio/AGVTransferClamp.png',
-          link: '/gitportfolio/public/AGVTransferClamp.png',
-          skills: ['DFMA', '3D Printing', 'Equipment Integration'],
-          excludeSkills: ['Equipment Integration'],
-          slug: 'agv-pneumatic-transfer-clamp',
+             '/gitportfolio/Fuel Line Checker R1.jpg',
+          link: '/gitportfolio/projects/FuelChecker.html',
+          skills: ['Arduino IDE Coding', 'Circuit Design', 'Iterative Rapid Prototyping'],
+          excludeSkills: ['Iterative Rapid Prototyping'],
+          slug: 'fuel-line-connection-checker',
             details: {
-            subtitle: '',
+            subtitle: 'Toyota Motor Manufacturing Canada',
           
             overview: '',
           
             sections: [
+              {
+                title: 'Breaking Down the Problem',
+                text: '',
+              },
               {
                 title: 'Design Requirements',
                 text: '',
@@ -137,13 +102,17 @@ const CONFIG = {
                 title: 'Results & Takeaways',
                 text: '',
               },
+              {
+                title: 'Further Development',
+                text: '',
+              },
             ],
           },
         },
         {
           title: 'Autonomous Block Sorting Robot',
           description:
-            'Autonomous VEX IQ robot that identifies LEGO blocks by colour or dimensions and sorts them into three designated compartments.',
+            'VEX IQ robot that identifies LEGO blocks by colour or dimensions and sorts them into designated compartments.',
           imageUrl:
             '/gitportfolio/VEXRobot.jpg',
           link: '/gitportfolio/public/VEXRobot.jpg',
@@ -173,6 +142,37 @@ const CONFIG = {
               },
               {
                 title: 'The Team',
+                text: '',
+              },
+            ],
+          },
+        },
+        {
+          title: 'AGV Pneumatic Transfer Clamp',
+          description:
+            'Stopper-clamp designed to secure Automated Guided Vehicle (AGV) carrying rear suspension member.',
+          imageUrl:
+            '/gitportfolio/AGVTransferClamp.png',
+          link: '/gitportfolio/public/AGVTransferClamp.png',
+          skills: ['DFMA', '3D Printing', 'Equipment Integration'],
+          excludeSkills: ['Equipment Integration'],
+          slug: 'agv-pneumatic-transfer-clamp',
+            details: {
+            subtitle: '',
+          
+            overview: '',
+          
+            sections: [
+              {
+                title: 'Design Requirements',
+                text: '',
+              },
+              {
+                title: 'Development',
+                text: '',
+              },
+              {
+                title: 'Results & Takeaways',
                 text: '',
               },
             ],
