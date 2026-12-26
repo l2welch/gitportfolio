@@ -65,7 +65,7 @@ const CONFIG = {
               
                     transitionToNext: {
                       title: 'Ergonomic & Assembly Refinement',
-                      text: `• Surface modelled thumb rests - eliminated sharp edge
+                      text: ` • Surface modelled thumb rests - eliminated sharp edge
                           • Screw-bolt handle mounting - quick assembly
                           • Round top design change - allows for hand-over-hand steering.`,
                     },
@@ -76,7 +76,7 @@ const CONFIG = {
               
                     transitionToNext: {
                       title: 'Frame Optimization',
-                      text: 'Reduced frame mass by simplifying design - ergonomic improvement.',
+                      text: ` • Simplified frame design - ergonomic improvement & weight reduction.',
                     },
                   },
                   {
