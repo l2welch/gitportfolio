@@ -62,10 +62,20 @@ const CONFIG = {
                   {
                     src: '/gitportfolio/SteeringWheelIteration1.jpg',
                     caption: 'Iteration 1',
+              
+                    transitionToNext: {
+                      title: 'Ergonomic & Assembly Refinement',
+                      text: 'Surface modelled thumb rests, screw-bolt handle mounting, and round-top hand-over-hand shape.',
+                    },
                   },
                   {
-                    src: '/gitportfolio/SteeringWheelIteration2.png',
+                    src: '/gitportfolio/SteeringWheelIteration2.jpg',
                     caption: 'Iteration 2',
+              
+                    transitionToNext: {
+                      title: 'Frame Optimization',
+                      text: 'Reduced frame mass by simplifying design - ergonomic improvement.',
+                    },
                   },
                   {
                     src: '/gitportfolio/SteeringWheelIteration3.jpg',
