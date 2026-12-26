@@ -44,7 +44,7 @@ const CONFIG = {
             details: {
             subtitle: 'University of Waterloo · Baja SAE',
           
-            overview: `Designed and fabricated a custom steering wheel for the University of Waterloo Baja SAE, a student design team which designs, constructs, and races an off-road buggy.
+            overview: `Designed and fabricated a custom steering wheel for the University of Waterloo Baja SAE team, a student-led engineering team that designs, builds, and races an off-road competition vehicle.
             
             The design needed to meet the following requirements: 
                  •  Accomodate range of hand sizes & be ergonomic
@@ -52,7 +52,7 @@ const CONFIG = {
                  •  Fit in car with adequate room for passenger
                  •  Lightweight
                  
-            This project involved three design iterations, a topology study for mass optimization, a load study, and in-house fabrication (TIG welding, waterjet, FDM 3D printing).`,
+            This project involved three iterations, a topology study for mass optimization, a load study, and in-house fabrication (TIG welding, waterjet, FDM 3D printing).`,
           
             sections: [
               {
@@ -87,11 +87,22 @@ const CONFIG = {
               },
               {
                 title: 'Validation & Analysis',
-                text: `Finite Element Analysis (FEA) and a Topology Optimization Study were performed to validate the structural integrity of the steering wheel under typical driving load cases, and minimize weight. Through this I was able to identify points of concentrated stress on the frame, and decrease the overall steering wheel mass.
+                text: `Finite Element Analysis (FEA) and a Topology Optimization Study were performed to validate the structural integrity of the steering wheel and to minimize weight. Through this I was able to identify points of concentrated stress on the frame, and decrease the overall steering wheel mass.
+                 
                  • Ran topology study which reduced frame mass by 35%
-                 • Ran linear and rotational FEA on Solidworks
-                 • Modified frame structure and fillets increasing FOS from .89 to 1.351, passing safety guidelines
+                 • Calculated maximum rotational force using a torque wrench and a welded jig mounted to steering column.
+                 • Modified frame structure and fillets increasing FOS from .89 to 1.351, passing safety guidelines.
                  `,
+                images: [
+                  {
+                    src: '/gitportfolio/TorqueJig.jpg',
+                    caption: 'Welded Jig for Rotational Force Measurement',
+                  },
+                  {
+                    src: '/gitportfolio/FEAFrame.jpg',
+                    caption: 'FOS Post-Modification',
+                  },
+                ],
               },
               {
                 title: 'Manufacturing',
