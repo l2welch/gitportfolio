@@ -1,5 +1,6 @@
 
 import { useEffect, useRef } from 'react';
+import { ProjectImage } from '../../interfaces/project-details';
 import { MdArrowBack, MdClose } from 'react-icons/md';
 import { SanitizedExternalProject } from '../../interfaces/sanitized-config';
 
