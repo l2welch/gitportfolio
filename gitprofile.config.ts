@@ -76,7 +76,7 @@ const CONFIG = {
               
                     transitionToNext: {
                       title: 'Frame Optimization',
-                      text: ` • Simplified frame design - ergonomic improvement & weight reduction.',
+                      text: ` • Simplified frame design - ergonomic improvement & weight reduction.`,
                     },
                   },
                   {
@@ -332,7 +332,7 @@ const CONFIG = {
   },
   resume: {
     fileUrl:
-      '/gitportfolio/Engineering Resume1.0.pdf', // Empty fileUrl will hide the `Download Resume` button.
+      '/gitportfolio/Engineering Resume1.0.pdf', // Empty fileUrl will hide the ` Resume` button.
   },
   skills: [
     'DFMA',
