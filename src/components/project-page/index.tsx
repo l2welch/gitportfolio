@@ -78,7 +78,9 @@ const ProjectImageGallery = ({
                 {/* Curved arrow — desktop */}
                 <svg
                   viewBox="0 0 120 36"
-                  className="hidden md:block w-24 h-8 text-primary mb-2"
+                  className={`hidden md:block w-24 h-8 text-primary mb-2 ${
+                    index === 0 ? 'md:translate-x-1/2' : 'md:-translate-x-1/2'
+                  }`}
                   fill="none"
                   stroke="currentColor"
                   strokeWidth="3"
