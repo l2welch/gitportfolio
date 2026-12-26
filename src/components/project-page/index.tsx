@@ -109,7 +109,7 @@ const ProjectContent = ({
                       `${section.title} image ${imageIndex + 1}`
                     }
                     loading="lazy"
-                    className="w-full max-h-[500px] object-contain rounded-md bg-base-200"
+                    className="w-full aspect-[4/3] object-cover rounded-sm"
                   />
 
                   {image.caption && (
