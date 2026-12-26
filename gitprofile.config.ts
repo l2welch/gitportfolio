@@ -99,7 +99,7 @@ const CONFIG = {
                     caption: 'Welded Jig for Rotational Force Measurement',
                   },
                   {
-                    src: '/gitportfolio/FEAFrame.jpg',
+                    src: '/gitportfolio/FEAFrame.png',
                     caption: 'FOS Post-Modification',
                   },
                 ],
