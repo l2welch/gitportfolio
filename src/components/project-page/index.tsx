@@ -92,10 +92,12 @@ const ProjectContent = ({
           {/* Section photographs */}
           {section.images && section.images.length > 0 && (
             <div
-              className={
+             className={
                 section.images.length === 1
                   ? 'grid grid-cols-1 gap-5'
-                  : 'grid grid-cols-1 sm:grid-cols-2 gap-5'
+                  : section.images.length === 3
+                    ? 'grid grid-cols-1 sm:grid-cols-3 gap-4'
+                    : 'grid grid-cols-1 sm:grid-cols-2 gap-5'
               }
             >
               {section.images.map((image, imageIndex) => (
