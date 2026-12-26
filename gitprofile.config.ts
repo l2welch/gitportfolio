@@ -65,7 +65,9 @@ const CONFIG = {
               
                     transitionToNext: {
                       title: 'Ergonomic & Assembly Refinement',
-                      text: 'Surface modelled thumb rests, screw-bolt handle mounting, and round-top hand-over-hand shape.',
+                      text: `• Surface modelled thumb rests - eliminated sharp edge
+                          • Screw-bolt handle mounting - quick assembly
+                          • Round top design change - allows for hand-over-hand steering.`,
                     },
                   },
                   {
