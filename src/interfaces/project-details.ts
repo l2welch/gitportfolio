@@ -1,6 +1,10 @@
 export interface ProjectImage {
   src: string;
   caption?: string;
+  transitionToNext?: {
+    title?: string;
+    text: string;
+  };
 }
 
 export interface ProjectSection {
