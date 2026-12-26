@@ -72,7 +72,7 @@ const ProjectImageGallery = ({
             image.transitionToNext &&
             index < images.length - 1 && (
               <div
-                className={`flex flex-col items-center md:col-span-4 md:row-start-2 ${transitionPositions[index]}`}
+                className={`flex flex-col items-center md:col-span-6 md:row-start-2 ${transitionPositions[index]}`}
               >
 
                 {/* Curved arrow — desktop */}
