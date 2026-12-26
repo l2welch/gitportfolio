@@ -85,7 +85,11 @@ const CONFIG = {
               },
               {
                 title: 'Validation & Analysis',
-                text: '',
+                text: `Finite Element Analysis (FEA) and a Topology Optimization Study were performed to validate the structural integrity of the steering wheel under typical driving load cases, and minimize weight. Through this I was able to identify points of concentrated stress on the frame, and decrease the overall steering wheel mass.
+                 • Ran topology study which reduced frame mass by 35%
+                 • Ran linear and rotational FEA on Solidworks
+                 • Modified frame structure and fillets increasing FOS from .89 to 1.351, passing safety guidelines
+                 `,
               },
               {
                 title: 'Manufacturing',
