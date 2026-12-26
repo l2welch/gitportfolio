@@ -1,5 +1,5 @@
 
-import { useEffect, useRef } from 'react';
+import { Fragment, useEffect, useRef } from 'react';
 import { ProjectImage } from '../../interfaces/project-details';
 import { MdArrowBack, MdClose } from 'react-icons/md';
 import { SanitizedExternalProject } from '../../interfaces/sanitized-config';
@@ -9,6 +9,123 @@ interface ProjectContentProps {
   isArt?: boolean;
   headingId?: string;
 }
+
+const ProjectImageGallery = ({
+  images,
+}: {
+  images: ProjectImage[];
+}) => {
+  const isTimeline =
+    images.length === 3 &&
+    images.some((image) => image.transitionToNext);
+
+  const imagePositions = [
+    'md:col-start-1',
+    'md:col-start-5',
+    'md:col-start-9',
+  ];
+
+  const transitionPositions = [
+    'md:col-start-3',
+    'md:col-start-7',
+  ];
+
+  return (
+    <div
+      className={
+        isTimeline
+          ? 'grid grid-cols-1 md:grid-cols-12 gap-4'
+          : images.length === 1
+            ? 'grid grid-cols-1 gap-5'
+            : images.length === 3
+              ? 'grid grid-cols-1 sm:grid-cols-3 gap-4'
+              : 'grid grid-cols-1 sm:grid-cols-2 gap-5'
+      }
+    >
+      {images.map((image, index) => (
+        <Fragment key={index}>
+
+          {/* Project image and caption */}
+          <figure
+            className={
+              isTimeline
+                ? `min-w-0 md:col-span-4 md:row-start-1 ${imagePositions[index]}`
+                : 'min-w-0'
+            }
+          >
+            <img
+              src={image.src}
+              alt={image.caption || `Project image ${index + 1}`}
+              loading="lazy"
+              className="w-full aspect-[4/3] object-cover rounded-sm"
+            />
+
+            {image.caption && (
+              <figcaption className="text-sm text-base-content/70 mt-2 text-center">
+                {image.caption}
+              </figcaption>
+            )}
+          </figure>
+
+          {/* Transition between design iterations */}
+          {isTimeline &&
+            image.transitionToNext &&
+            index < images.length - 1 && (
+              <div
+                className={`flex flex-col items-center md:col-span-4 md:row-start-2 ${transitionPositions[index]}`}
+              >
+
+                {/* Curved arrow — desktop */}
+                <svg
+                  viewBox="0 0 120 36"
+                  className="hidden md:block w-24 h-8 text-primary mb-2"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="3"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 5 Q55 49 111 5" />
+                  <path d="M94 5 L111 5 L107 21" />
+                </svg>
+
+                {/* Downward arrow — mobile */}
+                <svg
+                  viewBox="0 0 24 32"
+                  className="md:hidden w-6 h-8 text-primary mb-2"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 2 V28 M5 21 L12 28 L19 21" />
+                </svg>
+
+                {/* Design changes text box */}
+                <div className="w-full bg-primary/10 border border-primary/30 rounded-md p-3">
+
+                  {image.transitionToNext.title && (
+                    <h3 className="font-semibold text-base-content text-sm mb-1">
+                      {image.transitionToNext.title}
+                    </h3>
+                  )}
+
+                  <p className="text-sm text-base-content/80 leading-relaxed whitespace-pre-line">
+                    {image.transitionToNext.text}
+                  </p>
+
+                </div>
+              </div>
+            )}
+
+        </Fragment>
+      ))}
+    </div>
+  );
+};
 
 const ProjectContent = ({
   project,
@@ -92,35 +209,7 @@ const ProjectContent = ({
 
           {/* Section photographs */}
           {section.images && section.images.length > 0 && (
-            <div
-             className={
-                section.images.length === 1
-                  ? 'grid grid-cols-1 gap-5'
-                  : section.images.length === 3
-                    ? 'grid grid-cols-1 sm:grid-cols-3 gap-4'
-                    : 'grid grid-cols-1 sm:grid-cols-2 gap-5'
-              }
-            >
-              {section.images.map((image, imageIndex) => (
-                <figure key={imageIndex}>
-                  <img
-                    src={image.src}
-                    alt={
-                      image.caption ||
-                      `${section.title} image ${imageIndex + 1}`
-                    }
-                    loading="lazy"
-                    className="w-full aspect-[4/3] object-cover rounded-sm"
-                  />
-
-                  {image.caption && (
-                    <figcaption className="text-sm text-base-content/60 mt-2 text-center">
-                      {image.caption}
-                    </figcaption>
-                  )}
-                </figure>
-              ))}
-            </div>
+              <ProjectImageGallery images={section.images} />
           )}
         </section>
       ))}
