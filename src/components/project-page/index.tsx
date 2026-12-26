@@ -26,7 +26,7 @@ const ProjectImageGallery = ({
   ];
 
   const transitionPositions = [
-    'md:col-start-3',
+    'md:col-start-1',
     'md:col-start-7',
   ];
 
