@@ -44,17 +44,15 @@ const CONFIG = {
             details: {
             subtitle: 'University of Waterloo · Baja SAE',
           
-            overview: 'a',
-          
-            sections: [
-              {
-                title: 'Design Requirements',
-                text: `The design needed to meet the following requirements: 
+            overview: `Designed and fabricated a custom steering wheel for the University of Waterloo Baja SAE, a student design team focused on designing, constructing, and racing an off-road buggy.
+            
+            The design needed to meet the following requirements: 
                  •  Accomodate range of hand sizes & be ergonomic
                  •  Withstand linear and rotational forces from steering use
                  •  Fit in car with adequate room for passenger
                  •  Lightweight`,
-              },
+          
+            sections: [
               {
                 title: 'Prototyping',
                 text: '',
