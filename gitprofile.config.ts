@@ -44,7 +44,7 @@ const CONFIG = {
             details: {
             subtitle: 'University of Waterloo · Baja SAE',
           
-            overview: '',
+            overview: 'a',
           
             sections: [
               {
