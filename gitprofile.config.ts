@@ -87,16 +87,11 @@ const CONFIG = {
               },
               {
                 title: 'Validation & Analysis',
-                text: `Finite Element Analysis (FEA) and a Topology Optimization Study were performed to validate the structural integrity of the steering wheel and to minimize weight. Through this I was able to identify points of concentrated stress on the frame, and decrease the overall steering wheel mass.
-                 
-                 • Reduced frame mass by 35% through SOLIDWORKS Simulation topology study which identified material that could be removed without compromising structural performance.
-                 • Calculated maximum steering torque using a torque wrench and a welded jig mounted to steering column.
-                 • Modified frame structure and fillets increasing Factor of Safety (FOS) from .89 to 1.351, passing safety guidelines.
-                 `,
+                text: `Finite Element Analysis (FEA) and a Topology Optimization Study were performed to validate the structural integrity of the steering wheel and to minimize weight. Through this I was able to identify points of concentrated stress on the frame, and decrease the overall steering wheel mass.`,
+            
                 subsections: [
                 {
                   title: 'Topology Optimization',
-                  text: `Additional explanation of the topology optimization process.`,
                   images: [
                     {
                       src: '/gitportfolio/PreTop.png',
@@ -121,6 +116,7 @@ const CONFIG = {
                       caption: 'Post-Topology Optimization Frame',
                     },
                   ],
+                  text: ' • Reduced frame mass by 35% through SOLIDWORKS Simulation topology study which identified material that could be removed without compromising structural performance.',
                 },
                  {
                   title: 'Load Study',
@@ -139,6 +135,8 @@ const CONFIG = {
                       caption: 'FOS Post-Modification',
                     },
                   ],
+                  text: ` • Calculated maximum steering torque using a torque wrench and a welded jig mounted to steering column.
+                          • Modified frame structure and fillets increasing Factor of Safety (FOS) from .89 to 1.351, passing safety guidelines.`,
                 },
               ],
             },
