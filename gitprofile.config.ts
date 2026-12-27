@@ -127,7 +127,7 @@ const CONFIG = {
                       caption: 'Welded Jig for Rotational Force Measurement',
                     },
                     {
-                      src: '/gitportfolio/TorqueSketch.jpg',
+                      src: '/gitportfolio/TorqueSketch.png',
                       caption: 'Concept Sketch of Torque Jig',
                     },
                     {
