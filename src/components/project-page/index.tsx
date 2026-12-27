@@ -209,13 +209,34 @@ const ProjectContent = ({
             </p>
           )}
 
-          {/* Section photographs */}
+        {/* Section photographs */}
           {section.images && section.images.length > 0 && (
               <ProjectImageGallery images={section.images} />
           )}
         </section>
       ))}
     </article>
+
+    {/* Subsections */}
+    {section.subsections?.map((subsection, subIndex) => (
+      <div key={subIndex} className="mt-8">
+    
+        <h3 className="text-lg sm:text-xl font-semibold mb-3">
+          {subsection.title}
+        </h3>
+    
+        {subsection.text && (
+          <p className="text-base leading-relaxed whitespace-pre-line mb-5">
+            {subsection.text}
+          </p>
+        )}
+    
+        {subsection.images && subsection.images.length > 0 && (
+          <ProjectImageGallery images={subsection.images} />
+        )}
+
+  </div>
+))}
   );
 };
 
