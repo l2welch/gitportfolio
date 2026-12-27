@@ -99,8 +99,16 @@ const CONFIG = {
                   text: `Additional explanation of the topology optimization process.`,
                   images: [
                     {
-                      src: '/gitportfolio/TopologyStudy.png',
+                      src: '/gitportfolio/PreTop.png',
+                      caption: 'Pre-Topology Optimization',
+                    },
+                    {
+                      src: '/gitportfolio/Top.png',
                       caption: 'Topology Optimization Results',
+                    },
+                    {
+                      src: '/gitportfolio/PostTop.png',
+                      caption: 'Post-Topology Optimization Frame',
                     },
                   ],
                 },
@@ -111,6 +119,10 @@ const CONFIG = {
                     {
                       src: '/gitportfolio/TorqueJig.jpg',
                       caption: 'Welded Jig for Rotational Force Measurement',
+                    },
+                    {
+                      src: '/gitportfolio/TorqueSketch.jpg',
+                      caption: 'Concept Sketch of Torque Jig',
                     },
                     {
                       src: '/gitportfolio/FEAFrame.png',
