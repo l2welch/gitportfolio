@@ -69,7 +69,7 @@ const ProjectImageGallery = ({
                 index < images.length - 1 && (
                   <svg
                     viewBox="0 0 120 36"
-                    className="hidden md:block absolute left-full ml-2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-20 lg:w-32 h-8 text-gray-400"
+                    className="hidden md:block absolute left-full ml-2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-20 lg:w-32 h-8 text-primary"
                     fill="none"
                     stroke="currentColor"
                     strokeWidth="3.5"
