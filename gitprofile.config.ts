@@ -89,24 +89,40 @@ const CONFIG = {
                 title: 'Validation & Analysis',
                 text: `Finite Element Analysis (FEA) and a Topology Optimization Study were performed to validate the structural integrity of the steering wheel and to minimize weight. Through this I was able to identify points of concentrated stress on the frame, and decrease the overall steering wheel mass.
                  
-                 • Ran topology study which reduced frame mass by 35%
-                 • Calculated maximum rotational force using a torque wrench and a welded jig mounted to steering column.
-                 • Modified frame structure and fillets increasing FOS from .89 to 1.351, passing safety guidelines.
+                 • Reduced frame mass by 35% through SOLIDWORKS Simulation topology study which identified material that could be removed without compromising structural performance.
+                 • Calculated maximum steering torque using a torque wrench and a welded jig mounted to steering column.
+                 • Modified frame structure and fillets increasing Factor of Safety (FOS) from .89 to 1.351, passing safety guidelines.
                  `,
-                images: [
-                  {
-                    src: '/gitportfolio/TorqueJig.jpg',
-                    caption: 'Welded Jig for Rotational Force Measurement',
-                  },
-                  {
-                    src: '/gitportfolio/FEAFrame.png',
-                    caption: 'FOS Post-Modification',
-                  },
-                ],
-              },
+                subsections: [
+                {
+                  title: 'Topology Optimization',
+                  text: `Additional explanation of the topology optimization process.`,
+                  images: [
+                    {
+                      src: '/gitportfolio/TopologyStudy.png',
+                      caption: 'Topology Optimization Results',
+                    },
+                  ],
+                },
+                 {
+                  title: 'Load Study',
+                  text: 'How target Factor of Safety and specific load cases were defined, and results.',
+                  images: [
+                    {
+                      src: '/gitportfolio/TorqueJig.jpg',
+                      caption: 'Welded Jig for Rotational Force Measurement',
+                    },
+                    {
+                      src: '/gitportfolio/FEAFrame.png',
+                      caption: 'FOS Post-Modification',
+                    },
+                  ],
+                },
+              ],
+            },
               {
                 title: 'Manufacturing',
-                text: '',
+                text: 'The frame was waterjet in 6061 Aluminum, chosen for its strength, corrosion resistance, affordability, and availability. The handle is 3D printed in PLA, with 6 perimiter walls to allow for sanding and overall durability to sharp impact.',
               },
               {
                 title: 'Results & Takeaways',
