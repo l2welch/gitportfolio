@@ -11,6 +11,7 @@ export interface ProjectSection {
   title: string;
   text?: string;
   images?: ProjectImage[];
+  subsections?: ProjectSection[];
 }
 
 export interface ProjectDetails {
