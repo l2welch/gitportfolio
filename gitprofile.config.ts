@@ -101,10 +101,20 @@ const CONFIG = {
                     {
                       src: '/gitportfolio/PreTop.png',
                       caption: 'Pre-Topology Optimization',
+                      
+                      transitionToNext: {
+                      title: '',
+                      text: ``,
+                      },
                     },
                     {
                       src: '/gitportfolio/Top.png',
                       caption: 'Topology Optimization Results',
+                      
+                      transitionToNext: {
+                      title: '',
+                      text: ``,
+                      },
                     },
                     {
                       src: '/gitportfolio/PostTop.png',
