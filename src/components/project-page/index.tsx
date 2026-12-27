@@ -85,23 +85,23 @@ const ProjectImageGallery = ({
           )}
           </figure>
 
-          {/* Transition between design iterations */}
+         {/* Transition between design iterations */}
           {isTimeline &&
             image.transitionToNext &&
             index < images.length - 1 && (
               <div
                 className={`flex flex-col items-center md:col-span-6 md:row-start-2 ${transitionPositions[index]} ${
-                image.transitionToNext.title?.trim() ||
-                image.transitionToNext.text.trim()
-                  ? ''
-                  : 'md:hidden'
-              }`}
+                  image.transitionToNext.title?.trim() ||
+                  image.transitionToNext.text.trim()
+                    ? ''
+                    : 'md:hidden'
+                }`}
               >
-
+          
                 {/* Downward arrow — mobile */}
                 <svg
                   viewBox="0 0 24 32"
-                  className="md:hidden w-6 h-8 text-primary mb-2"
+                  className="md:hidden w-6 h-8 text-gray-400 mb-2"
                   fill="none"
                   stroke="currentColor"
                   strokeWidth="2"
@@ -111,26 +111,29 @@ const ProjectImageGallery = ({
                 >
                   <path d="M12 2 V28 M5 21 L12 28 L19 21" />
                 </svg>
-
+          
                 {/* Design changes text box */}
                 {(image.transitionToNext.title?.trim() ||
                   image.transitionToNext.text.trim()) && (
                   <div className="w-full bg-primary/10 border border-primary/30 rounded-md p-3">
-                
+          
                     {image.transitionToNext.title && (
                       <h3 className="font-semibold text-base-content text-sm mb-1">
                         {image.transitionToNext.title}
                       </h3>
                     )}
-                
+          
                     <p className="text-sm text-base-content/80 leading-relaxed whitespace-pre-line">
                       {image.transitionToNext.text}
                     </p>
-                
+          
                   </div>
                 )}
-
-        </Fragment>
+          
+              </div>
+            )}
+          
+          </Fragment>
       ))}
     </div>
   );
