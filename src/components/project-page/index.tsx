@@ -69,13 +69,14 @@ const ProjectImageGallery = ({
                 index < images.length - 1 && (
                   <svg
                     viewBox="0 0 120 36"
-                    className="hidden md:block absolute left-full ml-2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-20 lg:w-28 h-8 text-primary"
+                    className="hidden md:block absolute left-full ml-2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-20 lg:w-20 h-8 text-primary"
                     fill="none"
                     stroke="currentColor"
                     strokeWidth="3.5"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                     aria-hidden="true"
+                    preserveAspectRatio="none"
                   >
                     <path d="M5 18 H111" />
                     <path d="M103 11 L111 18 L103 25" />
