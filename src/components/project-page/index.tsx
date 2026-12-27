@@ -193,50 +193,57 @@ const ProjectContent = ({
         </p>
       </section>
 
-      {/* Individual project sections */}
+           {/* Individual project sections */}
       {(details?.sections || []).map((section, index) => (
         <section
           key={index}
           className="border-t border-base-300 pt-6 mb-8"
         >
+
+          {/* Section heading */}
           <h2 className="text-xl sm:text-2xl font-bold mb-4">
             {section.title}
           </h2>
 
+          {/* Section text */}
           {section.text && (
             <p className="text-base leading-relaxed whitespace-pre-line mb-5">
               {section.text}
             </p>
           )}
 
-        {/* Section photographs */}
+          {/* Section photographs */}
           {section.images && section.images.length > 0 && (
-              <ProjectImageGallery images={section.images} />
+            <ProjectImageGallery images={section.images} />
           )}
+
+          {/* Subsections */}
+          {section.subsections?.map((subsection, subIndex) => (
+            <div key={subIndex} className="mt-8">
+
+              {/* Subsection heading */}
+              <h3 className="text-lg sm:text-xl font-semibold mb-3">
+                {subsection.title}
+              </h3>
+
+              {/* Subsection text */}
+              {subsection.text && (
+                <p className="text-base leading-relaxed whitespace-pre-line mb-5">
+                  {subsection.text}
+                </p>
+              )}
+
+              {/* Subsection photographs */}
+              {subsection.images && subsection.images.length > 0 && (
+                <ProjectImageGallery images={subsection.images} />
+              )}
+
+            </div>
+          ))}
+
         </section>
       ))}
     </article>
-
-    {/* Subsections */}
-    {section.subsections?.map((subsection, subIndex) => (
-      <div key={subIndex} className="mt-8">
-    
-        <h3 className="text-lg sm:text-xl font-semibold mb-3">
-          {subsection.title}
-        </h3>
-    
-        {subsection.text && (
-          <p className="text-base leading-relaxed whitespace-pre-line mb-5">
-            {subsection.text}
-          </p>
-        )}
-    
-        {subsection.images && subsection.images.length > 0 && (
-          <ProjectImageGallery images={subsection.images} />
-        )}
-
-  </div>
-))}
   );
 };
 
