@@ -61,10 +61,28 @@ const ProjectImageGallery = ({
             />
 
             {image.caption && (
-              <figcaption className="text-sm text-base-content/70 mt-2 text-center">
-                {image.caption}
-              </figcaption>
-            )}
+            <figcaption className="relative text-sm text-base-content/70 mt-2 text-center">
+              {image.caption}
+          
+              {isTimeline &&
+                image.transitionToNext &&
+                index < images.length - 1 && (
+                  <svg
+                    viewBox="0 0 120 36"
+                    className="hidden md:block absolute left-full ml-2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-20 lg:w-32 h-8 text-gray-400"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="3.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 18 H111" />
+                    <path d="M97 5 L111 18 L97 31" />
+                  </svg>
+                )}
+            </figcaption>
+          )}
           </figure>
 
           {/* Transition between design iterations */}
@@ -74,23 +92,6 @@ const ProjectImageGallery = ({
               <div
                 className={`flex flex-col items-center md:col-span-6 md:row-start-2 ${transitionPositions[index]}`}
               >
-
-                {/* Curved arrow — desktop */}
-                <svg
-                  viewBox="0 0 120 36"
-                  className={`hidden md:block w-24 h-8 text-primary mb-2 ${
-                    index === 0 ? 'md:translate-x-1/2' : 'md:-translate-x-1/2'
-                  }`}
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="3"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M5 5 Q55 49 111 5" />
-                  <path d="M94 5 L111 5 L107 21" />
-                </svg>
 
                 {/* Downward arrow — mobile */}
                 <svg
