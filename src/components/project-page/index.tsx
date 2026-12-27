@@ -90,7 +90,12 @@ const ProjectImageGallery = ({
             image.transitionToNext &&
             index < images.length - 1 && (
               <div
-                className={`flex flex-col items-center md:col-span-6 md:row-start-2 ${transitionPositions[index]}`}
+                className={`flex flex-col items-center md:col-span-6 md:row-start-2 ${transitionPositions[index]} ${
+                image.transitionToNext.title?.trim() ||
+                image.transitionToNext.text.trim()
+                  ? ''
+                  : 'md:hidden'
+              }`}
               >
 
                 {/* Downward arrow — mobile */}
@@ -108,21 +113,22 @@ const ProjectImageGallery = ({
                 </svg>
 
                 {/* Design changes text box */}
-                <div className="w-full bg-primary/10 border border-primary/30 rounded-md p-3">
-
-                  {image.transitionToNext.title && (
-                    <h3 className="font-semibold text-base-content text-sm mb-1">
-                      {image.transitionToNext.title}
-                    </h3>
-                  )}
-
-                  <p className="text-sm text-base-content/80 leading-relaxed whitespace-pre-line">
-                    {image.transitionToNext.text}
-                  </p>
-
-                </div>
-              </div>
-            )}
+                {(image.transitionToNext.title?.trim() ||
+                  image.transitionToNext.text.trim()) && (
+                  <div className="w-full bg-primary/10 border border-primary/30 rounded-md p-3">
+                
+                    {image.transitionToNext.title && (
+                      <h3 className="font-semibold text-base-content text-sm mb-1">
+                        {image.transitionToNext.title}
+                      </h3>
+                    )}
+                
+                    <p className="text-sm text-base-content/80 leading-relaxed whitespace-pre-line">
+                      {image.transitionToNext.text}
+                    </p>
+                
+                  </div>
+                )}
 
         </Fragment>
       ))}
