@@ -84,14 +84,10 @@ const CONFIG = {
                     caption: 'Iteration 3',
                   },
                 ],
-              },
-              {
-                title: 'Validation & Analysis',
-                text: `Finite Element Analysis (FEA) and a Topology Optimization Study were performed to validate the structural integrity of the steering wheel and to minimize weight. Through this I was able to identify points of concentrated stress on the frame, and decrease the overall steering wheel mass.`,
-            
                 subsections: [
                 {
                   title: 'Topology Optimization',
+                  text: 'Reduced frame mass by 35% through SOLIDWORKS Simulation topology study which identified material that could be removed without compromising structural performance.',
                   images: [
                     {
                       src: '/gitportfolio/PreTop.png',
@@ -116,8 +112,14 @@ const CONFIG = {
                       caption: 'Post-Topology Optimization Frame',
                     },
                   ],
-                  text: ' • Reduced frame mass by 35% through SOLIDWORKS Simulation topology study which identified material that could be removed without compromising structural performance.',
                 },
+              ],
+              },
+              {
+                title: 'Validation & Analysis',
+                text: `Finite Element Analysis (FEA) and a Topology Optimization Study were performed to validate the structural integrity of the steering wheel and to minimize weight. Through this I was able to identify points of concentrated stress on the frame, and decrease the overall steering wheel mass.`,
+            
+                subsections: [
                  {
                   title: 'Load Study',
                   text: 'How target Factor of Safety and specific load cases were defined, and results.',
