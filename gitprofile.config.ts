@@ -127,7 +127,7 @@ const CONFIG = {
                   text: 'How target Factor of Safety and specific load cases were defined, and results.',
                   images: [
                     {
-                      src: '/gitportfolio/TorqueJig.jpg',
+                      src: '/gitportfolio/TorqueJig.png',
                       caption: 'Welded Jig for Rotational Force Measurement',
                     },
                     {
