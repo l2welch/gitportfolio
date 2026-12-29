@@ -39,7 +39,7 @@ const CONFIG = {
           imageUrl:
             '/gitportfolio/BajaSteeringWheel.jpg',
           link: '/gitportfolio/projects/BajaSteeringWheel.jpg',
-          skills: ['Surface Modelling', 'FEA (SOLIDWORKS Simulation)', 'Mass Optimization'],
+          skills: ['Structural Analysis', 'FEA (SOLIDWORKS Simulation)', 'Surface Modelling', 'Mass Optimization'],
           slug: 'baja-steering-wheel',
             details: {
             subtitle: 'University of Waterloo · Baja SAE',
