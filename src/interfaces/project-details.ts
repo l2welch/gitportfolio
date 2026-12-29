@@ -4,6 +4,7 @@ export interface ProjectImage {
   transitionToNext?: {
     title?: string;
     text: string;
+    fit?: 'cover' | 'contain';
   };
 }
 
