@@ -229,7 +229,7 @@ const CONFIG = {
           imageUrl:
              '/gitportfolio/Fuel Line Checker R1.jpg',
           link: '/gitportfolio/projects/FuelChecker.html',
-          skills: ['Arduino IDE Coding', 'Circuit Design', 'Iterative Rapid Prototyping'],
+          skills: ['Arduino IDE Coding', 'Circuit Design', 'Iterative Rapid Prototyping', 'Human-Centered Design'],
           excludeSkills: ['Iterative Rapid Prototyping'],
           slug: 'fuel-line-connection-checker',
             details: {
