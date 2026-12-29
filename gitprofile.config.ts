@@ -48,7 +48,7 @@ const CONFIG = {
             
             The design needed to meet the following requirements: 
                  •  Accomodate range of hand sizes & be ergonomic
-                 •  Withstand linear and rotational forces from steering use
+                 •  Withstand axial and torsional forces from steering use
                  •  Fit in car with adequate room for passenger
                  •  Lightweight
                  
@@ -118,15 +118,15 @@ const CONFIG = {
               {
                 title: 'Validation & Analysis',
               
-                text: `Structural performance was assessed through a combination of physical testing, analytical calculations and Finite Element Analysis (FEA) in SOLIDWORKS Simulation. Two critical loading conditions were investigated: torsional loading during steering and axial loading from driver interaction during sudden deceleration.
+                text: `The structural integrity of the frame was assessed through a combination of physical testing, hand calculations and Finite Element Analysis (FEA) in SOLIDWORKS Simulation. Two loading conditions were investigated: torsional loading during steering and axial loading from sudden deceleration.
               
-                The objective was to balance structural integrity with mass optimization, using a Factor of Safety (FOS) of 2.0 as a preferred design goal and 1.0 as the theoretical yield threshold for the applied simulation loads.`,
+                       Given the assumptions made in load calculations and emphasis on weight reduction, a FOS between 1.0 and 2.0 was considered a reasonable design target, with 1.0 representing the theoretical yield threshold.
               
                 subsections: [
                   {
                     title: 'Experimental Torque Measurement',
               
-                    text: `To establish realistic steering loads, I fabricated a welded jig that mounted directly to the steering column through the quick-release interface. A torque wrench was used to measure steering resistance with the vehicle stationary on a high-friction concrete surface.
+                    text: `To measure realistic steering loads, I made a waterjet/welded jig that mounted directly to the steering column through a quick-release adapter. A torque wrench was used to measure steering resistance with the vehicle stationary on a high-friction concrete surface.
               
                     A maximum steering torque of approximately 150 Nm (110 ft-lb) was measured. This was increased to 200 Nm for simulation to account for variations in tire grip, steering interference and potential kickback.`,
               
@@ -145,7 +145,7 @@ const CONFIG = {
                   {
                     title: 'Torsional Load Analysis',
               
-                    text: `A static FEA study was conducted using a 6061-T6 aluminum frame, with fixtures at the central mounting holes and a 200 Nm torque applied tangentially along the outer frame.
+                    text: `A static FEA study was conducted using a 6061-T6 aluminum frame, with fixtures at the central mounting holes and a 200 Nm torque applied tangentially along the gripping portion of the outer frame.
               
                     The initial simulation identified a stress concentration at a frame fillet, exceeding the material's yield strength. Increasing the frame thickness from 1/4" to 3/8" reduced peak stress by approximately 33%.
               
@@ -200,17 +200,15 @@ const CONFIG = {
                   {
                     title: 'Analysis Results',
               
-                    text: `Torsional loading was identified as the governing design condition, producing a minimum Factor of Safety of 1.19, compared with 2.68 under axial loading.
+                    text: `Torsional loading was identified as the governing load condition, producing a Factor of Safety of 1.19, compared with 2.68 under axial loading.
               
-                    The revised frame remained below the material's yield strength in both modeled load cases. The torsional result, however, remained below the preferred FOS of 2.0, highlighting the trade-off between mass optimization and structural margin.
-              
-                    These results are limited to the modeled static loading conditions.`,
+                    The revised frame remained below the material's yield strength in both modeled load cases. The torsional result, however, remained below the preferred FOS of 2.0. Given the importance of mass optimization in Baja SAE, and the ease of steering wheel replacement, this was considered an acceptable design outcome. A second steering wheel was manufactured as a readily available replacement in case of failure during competition.`,
                   },
                 ],
               },
               {
                 title: 'Manufacturing',
-                text: 'The frame was waterjet in 6061 Aluminum, chosen for its strength, corrosion resistance, affordability, and availability. The handle is 3D printed in PLA, with 6 perimiter walls to allow for sanding and overall durability to sharp impact.',
+                text: 'The frame was waterjet in 6061 Aluminum, chosen for its strength, corrosion resistance, affordability, and availability. The handle was 3D printed in PLA, with 6 perimiter walls to allow for sanding and overall durability to sharp impact.',
               },
               {
                 title: 'Results & Takeaways',
