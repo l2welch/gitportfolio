@@ -120,7 +120,7 @@ const CONFIG = {
               
                 text: `The structural integrity of the frame was assessed through a combination of physical testing, hand calculations and Finite Element Analysis (FEA) in SOLIDWORKS Simulation. Two loading conditions were investigated: torsional loading during steering and axial loading from sudden deceleration.
               
-                       Given the assumptions made in load calculations and emphasis on weight reduction, a FOS between 1.0 and 2.0 was considered a reasonable design target, with 1.0 representing the theoretical yield threshold.
+                       Given the assumptions made in load calculations and emphasis on weight reduction, a FOS between 1.0 and 2.0 was considered a reasonable design target, with 1.0 representing the theoretical yield threshold.`,
               
                 subsections: [
                   {
