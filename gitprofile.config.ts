@@ -56,6 +56,15 @@ const CONFIG = {
           
             sections: [
               {
+                title: 'Results & Takeaways',
+                text: `• FEA: Accurate constraints, load cases and force application areas are essential for realistic simulation results.
+                        • Physical Testing: Measured loads provide more reliable simulation inputs than theoretical estimates alone.
+                        • Factor of Safety: Targets should consider load uncertainty, material properties, consequences of failure and weight constraints.
+                        • Design Trade-offs: Improving strength, reducing weight and simplifying manufacturing often involve compromises.
+                        • Systems Integration: Failure at the steering column highlighted the importance of considering surrounding components and how they interact with the design.
+                        • Prototyping: Physical prototypes reveal ergonomic and assembly issues that are not always apparent in CAD.`,
+              },
+              {
                 title: 'Prototyping',
                 text: '',
                 images: [
@@ -216,10 +225,6 @@ const CONFIG = {
               {
                 title: 'Manufacturing',
                 text: 'The frame was waterjet in 6061 Aluminum, chosen for its strength, corrosion resistance, affordability, and availability. The handle is 3D printed in PLA, with 6 perimiter walls to allow for sanding and overall durability to sharp impact.',
-              },
-              {
-                title: 'Results & Takeaways',
-                text: '',
               },
             ],
           },
