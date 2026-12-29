@@ -57,26 +57,24 @@ const CONFIG = {
             sections: [
               {
                 title: 'Prototyping',
-                text: '',
+                text: `Iteration 1 -> Iteration 2: Ergonomic & Assembly Refinement
+                          • Surface modelled thumb rests - eliminated sharp edge
+                          • Screw-bolt handle mounting - quick assembly
+                          • Round top design change - allows for hand-over-hand steering.
+                          
+                      Iteration 2 -> Iteration 3: Frame Optimization
+                      • Simplified frame design - ergonomic improvement & weight reduction.`,
                 images: [
                   {
                     src: '/gitportfolio/SteeringWheelIteration1.jpg',
                     caption: 'Iteration 1',
-              
-                    transitionToNext: {
-                      title: 'Ergonomic & Assembly Refinement',
-                      text: ` • Surface modelled thumb rests - eliminated sharp edge
-                          • Screw-bolt handle mounting - quick assembly
-                          • Round top design change - allows for hand-over-hand steering.`,
+                    transitionToNext: { text: '' },
                     },
                   },
                   {
                     src: '/gitportfolio/SteeringWheelIteration2.png',
                     caption: 'Iteration 2',
-              
-                    transitionToNext: {
-                      title: 'Frame Optimization',
-                      text: ` • Simplified frame design - ergonomic improvement & weight reduction.`,
+                    transitionToNext: { text: '' },
                     },
                   },
                   {
