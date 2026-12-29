@@ -1,10 +1,10 @@
 export interface ProjectImage {
   src: string;
   caption?: string;
+  fit?: 'cover' | 'contain';
   transitionToNext?: {
     title?: string;
     text: string;
-    fit?: 'cover' | 'contain';
   };
 }
 
