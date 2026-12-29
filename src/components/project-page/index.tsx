@@ -73,7 +73,7 @@ const ProjectImageGallery = ({
                 index < images.length - 1 && (
                   <svg
                     viewBox="0 0 120 36"
-                    className="hidden md:block absolute left-full ml-2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-20 lg:w-20 h-8 text-primary"
+                    className="hidden md:block absolute left-full ml-2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-20 lg:w-16 h-8 text-base-content/70"
                     fill="none"
                     stroke="currentColor"
                     strokeWidth="3.5"
@@ -106,7 +106,7 @@ const ProjectImageGallery = ({
                 {/* Downward arrow — mobile */}
                 <svg
                   viewBox="0 0 24 32"
-                  className="md:hidden w-6 h-8 text-gray-400 mb-2"
+                  className="md:hidden w-6 h-8 text-base-content/70 mb-2"
                   fill="none"
                   stroke="currentColor"
                   strokeWidth="2"
