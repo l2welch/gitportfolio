@@ -115,33 +115,98 @@ const CONFIG = {
                 },
               ],
               },
+              
               {
                 title: 'Validation & Analysis',
-                text: `Finite Element Analysis (FEA) and a Topology Optimization Study were performed to validate the structural integrity of the steering wheel and to minimize weight. Through this I was able to identify points of concentrated stress on the frame, and decrease the overall steering wheel mass.`,
-            
+              
+                text: `Structural performance was assessed through a combination of physical testing, analytical calculations and Finite Element Analysis (FEA) in SOLIDWORKS Simulation. Two critical loading conditions were investigated: torsional loading during steering and axial loading from driver interaction during sudden deceleration.
+              
+                The objective was to balance structural integrity with mass optimization, using a Factor of Safety (FOS) of 2.0 as a preferred design goal and 1.0 as the theoretical yield threshold for the applied simulation loads.`,
+              
                 subsections: [
-                 {
-                  title: 'Load Study',
-                  text: 'How target Factor of Safety and specific load cases were defined, and results.',
-                  images: [
-                    {
-                      src: '/gitportfolio/TorqueJig.png',
-                      caption: 'Welded Jig for Rotational Force Measurement',
-                    },
-                    {
-                      src: '/gitportfolio/TorqueSketch.png',
-                      caption: 'Concept Sketch of Torque Jig',
-                    },
-                    {
-                      src: '/gitportfolio/FEAFrame.png',
-                      caption: 'FOS Post-Modification',
-                    },
-                  ],
-                  text: ` • Calculated maximum steering torque using a torque wrench and a welded jig mounted to steering column.
-                          • Modified frame structure and fillets increasing Factor of Safety (FOS) from .89 to 1.351, passing safety guidelines.`,
-                },
-              ],
-            },
+                  {
+                    title: 'Experimental Torque Measurement',
+              
+                    text: `To establish realistic steering loads, I fabricated a welded jig that mounted directly to the steering column through the quick-release interface. A torque wrench was used to measure steering resistance with the vehicle stationary on a high-friction concrete surface.
+              
+                    A maximum steering torque of approximately 150 Nm (110 ft-lb) was measured. This was increased to 200 Nm for simulation to account for variations in tire grip, steering interference and potential kickback.`,
+              
+                    images: [
+                      {
+                        src: '/gitportfolio/TorqueJig.webp',
+                        caption: 'Custom Welded Torque Measurement Jig',
+                      },
+                      {
+                        src: '/gitportfolio/TorqueSketch.webp',
+                        caption: 'Experimental Torque Measurement Method',
+                      },
+                    ],
+                  },
+              
+                  {
+                    title: 'Torsional Load Analysis',
+              
+                    text: `A static FEA study was conducted using a 6061-T6 aluminum frame, with fixtures at the central mounting holes and a 200 Nm torque applied tangentially along the outer frame.
+              
+                    The initial simulation identified a stress concentration at a frame fillet, exceeding the material's yield strength. Increasing the frame thickness from 1/4" to 3/8" reduced peak stress by approximately 33%.
+              
+                    • Initial maximum von Mises stress: 347.9 MPa
+                    • Revised maximum von Mises stress: 231.8 MPa
+                    • Minimum Factor of Safety: 1.19`,
+              
+                    images: [
+                      {
+                        src: '/gitportfolio/Screenshot 2026-12-28 202608.webp',
+                        caption: 'Initial Frame — 347.9 MPa Peak Stress',
+                      },
+                      {
+                        src: '/gitportfolio/Screenshot 2026-12-28 202904.webp',
+                        caption: 'Revised Frame — 231.8 MPa Peak Stress',
+                      },
+                    ],
+                  },
+              
+                  {
+                    title: 'Axial Load Analysis',
+              
+                    text: `An axial load case was developed to estimate the force exerted by the driver on the steering wheel during sudden vehicle deceleration.
+              
+                    Assuming a maximum vehicle speed of 39 km/h and a stopping distance of 0.5 m:
+              
+                    a = v² / 2d = 117.3 m/s²
+              
+                    For a 60 kg driver restrained by a harness, an effective arm mass of 4–6 kg was assumed to load the steering wheel.
+              
+                    F = ma ≈ 470–704 N
+              
+                    A conservative design load of 1,000 N was selected relative to this estimate to account for uncertainties in posture, restraint and load transfer.
+              
+                    The simulation applied this force perpendicular to the frame, with fixtures representing the central mounting holes and quick-release interface.
+              
+                    • Applied axial load: 1,000 N
+                    • Maximum von Mises stress: 102.7 MPa
+                    • Minimum Factor of Safety: 2.68`,
+              
+                    images: [
+                      {
+                        src: '/gitportfolio/Screenshot 2026-12-28 213107.webp',
+                        caption: 'Axial Load Simulation — 1,000 N Applied Load',
+                      },
+                    ],
+                  },
+              
+                  {
+                    title: 'Analysis Results',
+              
+                    text: `Torsional loading was identified as the governing design condition, producing a minimum Factor of Safety of 1.19, compared with 2.68 under axial loading.
+              
+                    The revised frame remained below the material's yield strength in both modeled load cases. The torsional result, however, remained below the preferred FOS of 2.0, highlighting the trade-off between mass optimization and structural margin.
+              
+                    These results are limited to the modeled static loading conditions.`,
+                  },
+                ],
+              },
+
               {
                 title: 'Manufacturing',
                 text: 'The frame was waterjet in 6061 Aluminum, chosen for its strength, corrosion resistance, affordability, and availability. The handle is 3D printed in PLA, with 6 perimiter walls to allow for sanding and overall durability to sharp impact.',
