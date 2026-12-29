@@ -92,6 +92,7 @@ const CONFIG = {
                     {
                       src: '/gitportfolio/PreTop.png',
                       caption: 'Pre-Topology Optimization',
+                      fit: 'contain',
                       
                       transitionToNext: {
                       title: '',
@@ -101,6 +102,7 @@ const CONFIG = {
                     {
                       src: '/gitportfolio/Top.png',
                       caption: 'Topology Optimization Results',
+                      fit: 'contain',
                       
                       transitionToNext: {
                       title: '',
@@ -110,6 +112,7 @@ const CONFIG = {
                     {
                       src: '/gitportfolio/PostTop.png',
                       caption: 'Post-Topology Optimization Frame',
+                      fit: 'contain',
                     },
                   ],
                 },
@@ -158,10 +161,12 @@ const CONFIG = {
                       {
                         src: '/gitportfolio/Screenshot 2026-12-28 202608.png',
                         caption: 'Initial Frame — 347.9 MPa Peak Stress',
+                        fit: 'contain',
                       },
                       {
                         src: '/gitportfolio/Screenshot 2026-12-28 202904.png',
                         caption: 'Revised Frame — 231.8 MPa Peak Stress',
+                        fit: 'contain',
                       },
                     ],
                   },
@@ -191,6 +196,7 @@ const CONFIG = {
                       {
                         src: '/gitportfolio/Screenshot 2026-12-28 213107.png',
                         caption: 'Axial Load Simulation — 1,000 N Applied Load',
+                        fit: 'contain',
                       },
                     ],
                   },
