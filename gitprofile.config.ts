@@ -133,11 +133,11 @@ const CONFIG = {
               
                     images: [
                       {
-                        src: '/gitportfolio/TorqueJig.webp',
+                        src: '/gitportfolio/TorqueJig.jpg',
                         caption: 'Custom Welded Torque Measurement Jig',
                       },
                       {
-                        src: '/gitportfolio/TorqueSketch.webp',
+                        src: '/gitportfolio/TorqueSketch.png',
                         caption: 'Experimental Torque Measurement Method',
                       },
                     ],
@@ -156,11 +156,11 @@ const CONFIG = {
               
                     images: [
                       {
-                        src: '/gitportfolio/Screenshot 2026-12-28 202608.webp',
+                        src: '/gitportfolio/Screenshot 2026-12-28 202608.png',
                         caption: 'Initial Frame — 347.9 MPa Peak Stress',
                       },
                       {
-                        src: '/gitportfolio/Screenshot 2026-12-28 202904.webp',
+                        src: '/gitportfolio/Screenshot 2026-12-28 202904.png',
                         caption: 'Revised Frame — 231.8 MPa Peak Stress',
                       },
                     ],
@@ -189,7 +189,7 @@ const CONFIG = {
               
                     images: [
                       {
-                        src: '/gitportfolio/Screenshot 2026-12-28 213107.webp',
+                        src: '/gitportfolio/Screenshot 2026-12-28 213107.png',
                         caption: 'Axial Load Simulation — 1,000 N Applied Load',
                       },
                     ],
