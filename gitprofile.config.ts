@@ -69,13 +69,11 @@ const CONFIG = {
                     src: '/gitportfolio/SteeringWheelIteration1.jpg',
                     caption: 'Iteration 1',
                     transitionToNext: { text: '' },
-                    },
                   },
                   {
                     src: '/gitportfolio/SteeringWheelIteration2.png',
                     caption: 'Iteration 2',
                     transitionToNext: { text: '' },
-                    },
                   },
                   {
                     src: '/gitportfolio/SteeringWheelIteration3.jpg',
