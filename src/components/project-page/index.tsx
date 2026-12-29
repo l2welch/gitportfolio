@@ -57,7 +57,11 @@ const ProjectImageGallery = ({
               src={image.src}
               alt={image.caption || `Project image ${index + 1}`}
               loading="lazy"
-              className="w-full aspect-[4/3] object-cover rounded-sm"
+              className={`w-full aspect-[4/3] rounded-sm ${
+                image.fit === 'contain'
+                  ? 'object-contain bg-base-200'
+                  : 'object-cover'
+              }`}
             />
 
             {image.caption && (
