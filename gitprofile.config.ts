@@ -232,31 +232,203 @@ const CONFIG = {
           skills: ['Arduino IDE Coding', 'Circuit Design', 'Iterative Rapid Prototyping', 'Human-Centered Design'],
           excludeSkills: ['Iterative Rapid Prototyping'],
           slug: 'fuel-line-connection-checker',
-            details: {
-            subtitle: 'Toyota Motor Manufacturing Canada',
+          details: {
+            subtitle: 'Toyota Motor Manufacturing Canada · Manufacturing Engineering',
           
-            overview: '',
+            overview: `Designed, tested and validated an error-prevention (poka-yoke) tool to verify proper vapour line connection in the engine compartment.
+          
+            The redesigned tool reduced process time by 2 seconds per vehicle and eliminated vapour line fuel leak-related downtime during the observed implementation period. Unlike the previous tool, which failed approximately every two weeks, the new design experienced zero mechanical failures during this period.`,
           
             sections: [
               {
                 title: 'Breaking Down the Problem',
-                text: '',
+          
+                text: `The existing tool presented three main challenges:
+          
+                • Difficult sensor engagement — the small microswitch contact area required an average of 2.8 attempts to engage the tool.
+                • Inadequate error-proofing — the open tool contour could allow an incorrectly connected vapour line to pass inspection.
+                • Poor maintainability — electrical components secured with tape made repairs time-consuming and reduced component protection.`,
               },
+          
               {
                 title: 'Design Requirements',
-                text: '',
+          
+                subsections: [
+                  {
+                    title: 'Must Have',
+          
+                    text: `• Withstand repeated use in a production environment.
+                    • Reliably distinguish correctly and incorrectly connected vapour lines, with a target of 100% detection accuracy.
+                    • Allow for quick and easy repairs.
+                    • Be cost-effective to manufacture and maintain.
+                    • Accommodate operators with varying hand sizes, strength and physical abilities.`,
+                  },
+                  {
+                    title: 'Could Have',
+          
+                    text: `• Prevent manual bypass by requiring both correct tool application and confirmation of a properly connected vapour line.`,
+                  },
+                ],
               },
+          
               {
                 title: 'Development',
-                text: '',
+          
+                subsections: [
+                  {
+                    title: 'Concept Selection',
+          
+                    text: `Three design concepts were evaluated based on safety, quality, productivity, cost and implementation time.
+          
+                    A two-stage approach was selected: implement a short-term countermeasure to address immediate production concerns, followed by development of a more comprehensive dual-sensor verification tool.`,
+          
+                    decisionMatrix: {
+                      headers: [
+                        'Criteria',
+                        'Option 1 — Strain Gauge',
+                        'Option 2 — Short Term',
+                        'Option 3 — Long Term',
+                      ],
+          
+                      rows: [
+                        [
+                          'Concept',
+                          'Measure push-pull force using a strain gauge',
+                          'Redesign tool contour and sensor placement',
+                          'Microswitch and IMU dual-sensor verification',
+                        ],
+                        [
+                          'Safety',
+                          'Risk of excessive pulling force',
+                          'No concerns identified',
+                          'No concerns identified',
+                        ],
+                        [
+                          'Quality',
+                          'Calibration and reliability concerns',
+                          'Potential manual bypass',
+                          'Dual-sensor verification',
+                        ],
+                        [
+                          'Productivity',
+                          'Potential reliability-related downtime',
+                          'Improved usability',
+                          'Improved verification',
+                        ],
+                        [
+                          'Estimated Cost',
+                          '$1,600',
+                          '$546',
+                          '$700',
+                        ],
+                        [
+                          'Lead Time',
+                          '2–3 weeks',
+                          '1 week',
+                          '4–6 weeks',
+                        ],
+                        [
+                          'Decision',
+                          'Not selected',
+                          'Implemented',
+                          'Prototype developed',
+                        ],
+                      ],
+                    },
+                  },
+          
+                  {
+                    title: 'Iterative Design',
+          
+                    text: `The main design challenge was accommodating two vehicle models with different vapour line locations and limited working space around the connection.
+          
+                    The tool needed to integrate a microswitch, signal transmitter and a geometry that verified the retaining clip position.
+          
+                    Through 13 design iterations, feedback from production team members was incorporated to improve usability, size, durability and ease of repair.
+          
+                    Key design improvements included:
+          
+                    • Retaining-clip embossment for connection verification.
+                    • Sensor replacement and relocation for easier engagement.
+                    • Steel handle for improved durability.
+                    • Screw-mounted electrical component cover for quick repairs.`,
+          
+                    images: [
+                      {
+                        src: '/gitportfolio/image(20261230-192710).webp',
+                        caption: 'Previous Tool — Identified Design Issues',
+                        fit: 'contain',
+                        transitionToNext: {
+                          text: '',
+                        },
+                      },
+                      {
+                        src: '/gitportfolio/image(20261230-192728).webp',
+                        caption: 'Redesigned Tool — Key Improvements',
+                        fit: 'contain',
+                      },
+                    ],
+                  },
+          
+                  {
+                    title: 'Error-Proofing Mechanism',
+          
+                    text: `The redesigned tool uses the retaining clip position to distinguish between connected and disconnected vapour lines.
+          
+                    An inset microswitch and recessed retaining-clip geometry prevent the sensor from engaging when the clip is open or when the tool is applied to other parts of the vapour line. This addresses the false-confirmation risk associated with the original open-contour design.`,
+          
+                    images: [
+                      {
+                        src: '/gitportfolio/image(20261230-192742).webp',
+                        caption: 'Connection Verification — Open vs. Closed Retaining Clip',
+                        fit: 'contain',
+                      },
+                    ],
+                  },
+                ],
               },
+          
               {
-                title: 'Results & Takeaways',
-                text: '',
+                title: 'Results',
+          
+                text: `“It works every time, a real help for us.”
+                — TMMC Production Worker
+          
+                • Reduced process time by 2 seconds per vehicle, equivalent to approximately 16 minutes per production day.
+                • First-attempt tool engagement, compared with an average of 2.8 attempts previously.
+                • Zero mechanical failures during the observed implementation period, compared with failures approximately every two weeks.
+                • Elimination of vapour line fuel leak-related downtime during the same period.`,
               },
+          
               {
                 title: 'Further Development',
-                text: '',
+          
+                text: `Later in the term, I began developing the long-term concept identified in the decision matrix: a dual-sensor tool combining mechanical connection detection with orientation verification.
+          
+                The prototype used an Adafruit Feather ESP32 and an inertial measurement unit (IMU). Sensor calibration and orientation processing were programmed using Arduino IDE.
+          
+                A start-up calibration routine allowed acceptable roll, pitch and yaw values to be established without requiring changes to the software or hardware. This was designed to simplify future setup and maintenance.`,
+          
+                images: [
+                  {
+                    src: '/gitportfolio/IMG_6846.webp',
+                    caption: 'Dual-Sensor Confirmation Prototype',
+                  },
+                ],
+              },
+          
+              {
+                title: 'Takeaways',
+          
+                text: `• User Feedback: Involving production workers throughout development provides valuable insights into usability and practical design requirements.
+                
+                • Prioritization: Separating immediate concerns from long-term improvements allows countermeasures to be implemented quickly without compromising future development.
+                
+                • Error-Proofing: Designing a tool around physical features can reduce reliance on operator judgment and prevent incorrect confirmation.
+                
+                • Maintainability: Designing for quick repairs and component replacement is particularly important in high-volume manufacturing.
+                
+                • System Integration: Packaging constraints, vehicle variation and existing electrical components must be considered together throughout development.`,
               },
             ],
           },
