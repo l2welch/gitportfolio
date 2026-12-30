@@ -355,7 +355,7 @@ const CONFIG = {
           
                     images: [
                       {
-                        src: '/gitportfolio/image(20261230-192710).webp',
+                        src: '/gitportfolio/image(20261230-192710).png',
                         caption: 'Previous Tool — Identified Design Issues',
                         fit: 'contain',
                         transitionToNext: {
@@ -363,7 +363,7 @@ const CONFIG = {
                         },
                       },
                       {
-                        src: '/gitportfolio/image(20261230-192728).webp',
+                        src: '/gitportfolio/image(20261230-192728).png',
                         caption: 'Redesigned Tool — Key Improvements',
                         fit: 'contain',
                       },
@@ -379,7 +379,7 @@ const CONFIG = {
           
                     images: [
                       {
-                        src: '/gitportfolio/image(20261230-192742).webp',
+                        src: '/gitportfolio/image(20261230-192742).png',
                         caption: 'Connection Verification — Open vs. Closed Retaining Clip',
                         fit: 'contain',
                       },
@@ -411,7 +411,7 @@ const CONFIG = {
           
                 images: [
                   {
-                    src: '/gitportfolio/IMG_6846.webp',
+                    src: '/gitportfolio/IMG_6846.jpeg',
                     caption: 'Dual-Sensor Confirmation Prototype',
                   },
                 ],
